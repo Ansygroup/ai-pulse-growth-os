@@ -1,5 +1,61 @@
 {
- "checked_at": "2026-11-28T07:38:34.337440+00:00",
- "baseline_run": true,
- "changes": []
+ "checked_at": "2026-11-28T09:51:15.616068+00:00",
+ "baseline_run": false,
+ "changes": [
+  {
+   "domain": "aiweekdaily.com",
+   "before": {
+    "domain": "aiweekdaily.com",
+    "reachable": true,
+    "title": "AI Week Daily: The AI signal, every day. Free daily AI digest",
+    "home_hash": "f73182c223ee",
+    "sitemap_entries": 41,
+    "latest_lastmod": "2026-11-27"
+   },
+   "after": {
+    "domain": "aiweekdaily.com",
+    "reachable": true,
+    "title": "AI Week Daily: The AI signal, every day. Free daily AI digest",
+    "home_hash": "1e662bb7b0e0",
+    "sitemap_entries": 42,
+    "latest_lastmod": "2026-11-28"
+   }
+  },
+  {
+   "domain": "techradar.com",
+   "before": {
+    "domain": "techradar.com",
+    "reachable": true,
+    "title": "TechRadar | the technology experts",
+    "home_hash": "7d2b3b1487c7",
+    "sitemap_entries": 277,
+    "latest_lastmod": "2026-11-28T05:00:00Z"
+   },
+   "after": {
+    "domain": "techradar.com",
+    "reachable": true,
+    "title": "TechRadar | the technology experts",
+    "home_hash": "7d2b3b1487c7",
+    "sitemap_entries": 277,
+    "latest_lastmod": "2026-11-28T09:41:11Z"
+   }
+  },
+  {
+   "domain": "toolspedia.io",
+   "before": {
+    "domain": "toolspedia.io",
+    "reachable": true,
+    "title": "ToolsPedia | AI Tools, Apps &amp; Software Directory",
+    "home_hash": "ce8b541eb692"
+   },
+   "after": {
+    "domain": "toolspedia.io",
+    "reachable": true,
+    "title": "ToolsPedia | AI Tools, Apps &amp; Software Directory",
+    "home_hash": "ce8b541eb692",
+    "sitemap_entries": 0,
+    "latest_lastmod": null
+   }
+  }
+ ]
 }
