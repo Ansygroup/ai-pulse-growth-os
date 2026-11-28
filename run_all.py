@@ -5,7 +5,11 @@ from pathlib import Path
 from core import taskengine as te
 ROOT = Path(__file__).resolve().parent
 def main():
-    suite = unittest.defaultTestLoader.discover(str(ROOT / "tests"), pattern="test_*.py", top_level_dir=str(ROOT))
+    sys.path.insert(0, str(ROOT))
+    suite = unittest.TestSuite()
+    for f in sorted((ROOT / "tests").rglob("test_*.py")):
+        sys.path.insert(0, str(f.parent))
+        suite.addTests(unittest.defaultTestLoader.loadTestsFromName(f.stem))
     res = unittest.TextTestRunner(verbosity=0, stream=open("/dev/null", "w")).run(suite)
     fails = [(str(t).split(" ")[0] + " " + str(t).split("(")[-1].rstrip(")"), m.strip().splitlines()[-1]) for t, m in res.failures + res.errors]
     rep = {"ran_at": time.strftime("%Y-%m-%dT%H:%M:%S%z"), "tests_run": res.testsRun, "failures": len(res.failures),
