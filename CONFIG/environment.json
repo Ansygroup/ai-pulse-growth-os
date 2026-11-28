@@ -8,7 +8,7 @@
   "cloud_browser": "AVAILABLE but capped (5 leases, shared with other agents)",
   "scheduling": "AVAILABLE via Instinct wake schedules (not an OS cron)",
   "persistent_memory": "AVAILABLE (Instinct memory, maintained by indexer)",
-  "github_connector": "REQUIRES_CONFIGURATION: account Ansygroup connected but connector can only read/issue/PR; cannot create repos or push; gh CLI not authenticated",
+  "github_connector": "REQUIRES_CONFIGURATION: owner GitHub account connected but connector can only read/issue/PR; cannot create repos or push; gh CLI not authenticated",
   "google_search_console": "UNAVAILABLE: not connected for aiblogger.us.ci",
   "ga4": "UNAVAILABLE: not connected",
   "bing_webmaster": "UNAVAILABLE: not connected",
