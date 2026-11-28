@@ -1,0 +1,408 @@
+{
+ "source": "DATABASE/content/content_audit_mohamedshelebi_aiblogger_us_ci.json",
+ "label": "INFERRED",
+ "note": "clusters from the site's own titles; volume/difficulty UNKNOWN (no keyword provider)",
+ "clusters": [
+  {
+   "topic_terms": [
+    "التنقل",
+    "السلامة",
+    "المدينة",
+    "بالدراجة",
+    "فوائده",
+    "وقواعد"
+   ],
+   "posts": [
+    {
+     "title": "التنقل بالدراجة في المدينة: فوائده وقواعد السلامة",
+     "url": "https://mohamedshelebi.aiblogger.us.ci/2026/11/blog-post_28.html",
+     "intent": "informational (default, INFERRED)"
+    }
+   ],
+   "search_volume": null,
+   "keyword_difficulty": null,
+   "metrics_label": "UNKNOWN"
+  },
+  {
+   "topic_terms": [
+    "الجبال",
+    "القهوة",
+    "حبة",
+    "رحلة",
+    "صغيرة",
+    "فنجانك"
+   ],
+   "posts": [
+    {
+     "title": "القهوة: رحلة حبة صغيرة من الجبال إلى فنجانك",
+     "url": "https://mohamedshelebi.aiblogger.us.ci/2026/11/blog-post_27.html",
+     "intent": "informational (default, INFERRED)"
+    }
+   ],
+   "search_volume": null,
+   "keyword_difficulty": null,
+   "metrics_label": "UNKNOWN"
+  },
+  {
+   "topic_terms": [
+    "الحضارة",
+    "الفلوكة",
+    "الفيضان",
+    "المصرية",
+    "النيل",
+    "شريان"
+   ],
+   "posts": [
+    {
+     "title": "النيل: شريان الحضارة المصرية من الفيضان إلى الفلوكة",
+     "url": "https://mohamedshelebi.aiblogger.us.ci/2026/11/vyacheslav-argenberg-cc-by-4.html",
+     "intent": "informational (default, INFERRED)"
+    }
+   ],
+   "search_volume": null,
+   "keyword_difficulty": null,
+   "metrics_label": "UNKNOWN"
+  },
+  {
+   "topic_terms": [
+    "الصباح",
+    "بهدوء",
+    "تبدأ",
+    "روتين",
+    "وإنتاجية؟",
+    "يومك"
+   ],
+   "posts": [
+    {
+     "title": "روتين الصباح: كيف تبدأ يومك بهدوء وإنتاجية؟",
+     "url": "https://mohamedshelebi.aiblogger.us.ci/2026/11/blog-post_754.html",
+     "intent": "informational"
+    }
+   ],
+   "search_volume": null,
+   "keyword_difficulty": null,
+   "metrics_label": "UNKNOWN"
+  },
+  {
+   "topic_terms": [
+    "أمام",
+    "الاستعمال",
+    "الشاشة",
+    "الصحي",
+    "الوقت",
+    "تقلل"
+   ],
+   "posts": [
+    {
+     "title": "الاستعمال الصحي للهاتف: كيف تقلل الوقت أمام الشاشة دون حرمان؟",
+     "url": "https://mohamedshelebi.aiblogger.us.ci/2026/11/blog-post_26.html",
+     "intent": "informational"
+    }
+   ],
+   "search_volume": null,
+   "keyword_difficulty": null,
+   "metrics_label": "UNKNOWN"
+  },
+  {
+   "topic_terms": [
+    "المحدود",
+    "بفعالية",
+    "تعلّم",
+    "تناسب",
+    "جديدة",
+    "خطة"
+   ],
+   "posts": [
+    {
+     "title": "تعلّم لغة جديدة بفعالية: خطة عملية تناسب وقتك المحدود",
+     "url": "https://mohamedshelebi.aiblogger.us.ci/2026/11/blog-post_446.html",
+     "intent": "informational (default, INFERRED)"
+    }
+   ],
+   "search_volume": null,
+   "keyword_difficulty": null,
+   "metrics_label": "UNKNOWN"
+  },
+  {
+   "topic_terms": [
+    "الأخطاء",
+    "الحر",
+    "الشائعة",
+    "العمل",
+    "المنزل",
+    "بخطوات"
+   ],
+   "posts": [
+    {
+     "title": "العمل الحر من المنزل: كيف تبدأ بخطوات واقعية وتتجنب الأخطاء الشائعة",
+     "url": "https://mohamedshelebi.aiblogger.us.ci/2026/11/blog-post_432.html",
+     "intent": "informational"
+    }
+   ],
+   "search_volume": null,
+   "keyword_difficulty": null,
+   "metrics_label": "UNKNOWN"
+  },
+  {
+   "topic_terms": [
+    "أوضح",
+    "التصوير",
+    "بالهاتف",
+    "بسيطة",
+    "لصور",
+    "نصائح"
+   ],
+   "posts": [
+    {
+     "title": "التصوير بالهاتف: نصائح بسيطة لصور أوضح وأجمل",
+     "url": "https://mohamedshelebi.aiblogger.us.ci/2026/11/blog-post_346.html",
+     "intent": "informational"
+    }
+   ],
+   "search_volume": null,
+   "keyword_difficulty": null,
+   "metrics_label": "UNKNOWN"
+  },
+  {
+   "topic_terms": [
+    "الاحتيال",
+    "الهاتف",
+    "تحذيرية",
+    "حماية",
+    "عبر",
+    "علامات"
+   ],
+   "posts": [
+    {
+     "title": "الاحتيال عبر الهاتف والرسائل: علامات تحذيرية وطرق حماية عملية",
+     "url": "https://mohamedshelebi.aiblogger.us.ci/2026/11/blog-post_293.html",
+     "intent": "informational (default, INFERRED)"
+    }
+   ],
+   "search_volume": null,
+   "keyword_difficulty": null,
+   "metrics_label": "UNKNOWN"
+  },
+  {
+   "topic_terms": [
+    "أعمق",
+    "أنشط",
+    "الصحي",
+    "النوم",
+    "بسيطة",
+    "عادات"
+   ],
+   "posts": [
+    {
+     "title": "النوم الصحي: عادات مسائية بسيطة لنوم أعمق واستيقاظ أنشط",
+     "url": "https://mohamedshelebi.aiblogger.us.ci/2026/11/blog-post_671.html",
+     "intent": "informational (default, INFERRED)"
+    }
+   ],
+   "search_volume": null,
+   "keyword_difficulty": null,
+   "metrics_label": "UNKNOWN"
+  },
+  {
+   "topic_terms": [
+    "القراءة",
+    "اليومية",
+    "تبدأ",
+    "حتى",
+    "ضيقًا",
+    "عادة"
+   ],
+   "posts": [
+    {
+     "title": "عادة القراءة اليومية: كيف تبدأ وتستمر حتى لو كان وقتك ضيقًا",
+     "url": "https://mohamedshelebi.aiblogger.us.ci/2026/11/blog-post_39.html",
+     "intent": "informational"
+    }
+   ],
+   "search_volume": null,
+   "keyword_difficulty": null,
+   "metrics_label": "UNKNOWN"
+  },
+  {
+   "topic_terms": [
+    "التفكير",
+    "المعلومة",
+    "النقدي",
+    "تصدقها",
+    "تفحص",
+    "تنشرها"
+   ],
+   "posts": [
+    {
+     "title": "التفكير النقدي: كيف تفحص المعلومة قبل أن تصدقها أو تنشرها",
+     "url": "https://mohamedshelebi.aiblogger.us.ci/2026/11/blog-post_625.html",
+     "intent": "informational"
+    }
+   ],
+   "search_volume": null,
+   "keyword_difficulty": null,
+   "metrics_label": "UNKNOWN"
+  },
+  {
+   "topic_terms": [
+    "الذاتية",
+    "السيرة",
+    "العمل",
+    "انتباه",
+    "تصنع",
+    "صاحب"
+   ],
+   "posts": [
+    {
+     "title": "كتابة السيرة الذاتية: كيف تصنع ملفًا واضحًا يلفت انتباه صاحب العمل",
+     "url": "https://mohamedshelebi.aiblogger.us.ci/2026/11/blog-post_801.html",
+     "intent": "informational"
+    }
+   ],
+   "search_volume": null,
+   "keyword_difficulty": null,
+   "metrics_label": "UNKNOWN"
+  },
+  {
+   "topic_terms": [
+    "الادخار",
+    "الشهري",
+    "بسيطة",
+    "بمبلغ",
+    "تبدأ",
+    "خطة"
+   ],
+   "posts": [
+    {
+     "title": "الادخار الشهري للمبتدئين: خطة بسيطة تبدأ بمبلغ صغير",
+     "url": "https://mohamedshelebi.aiblogger.us.ci/2026/11/blog-post_347.html",
+     "intent": "informational (default, INFERRED)"
+    }
+   ],
+   "search_volume": null,
+   "keyword_difficulty": null,
+   "metrics_label": "UNKNOWN"
+  },
+  {
+   "topic_terms": [
+    "القوية",
+    "المرور",
+    "تحمي",
+    "تنسى",
+    "حساباتك",
+    "دون"
+   ],
+   "posts": [
+    {
+     "title": "كلمات المرور القوية: كيف تحمي حساباتك دون أن تنسى شيئًا",
+     "url": "https://mohamedshelebi.aiblogger.us.ci/2026/11/blog-post_372.html",
+     "intent": "informational"
+    }
+   ],
+   "search_volume": null,
+   "keyword_difficulty": null,
+   "metrics_label": "UNKNOWN"
+  },
+  {
+   "topic_terms": [
+    "الماء",
+    "تجعله",
+    "تحتاج",
+    "شرب",
+    "عادة",
+    "فعلًا"
+   ],
+   "posts": [
+    {
+     "title": "شرب الماء: كم تحتاج فعلًا وكيف تجعله عادة يومية؟",
+     "url": "https://mohamedshelebi.aiblogger.us.ci/2026/11/blog-post_899.html",
+     "intent": "informational"
+    }
+   ],
+   "search_volume": null,
+   "keyword_difficulty": null,
+   "metrics_label": "UNKNOWN"
+  },
+  {
+   "topic_terms": [
+    "أخف",
+    "الوقت",
+    "بسيطة",
+    "تجعل",
+    "تنظيم",
+    "عادات"
+   ],
+   "posts": [
+    {
+     "title": "تنظيم الوقت للمبتدئين: عادات بسيطة تجعل يومك أخف",
+     "url": "https://mohamedshelebi.aiblogger.us.ci/2026/11/blog-post_25.html",
+     "intent": "informational (default, INFERRED)"
+    }
+   ],
+   "search_volume": null,
+   "keyword_difficulty": null,
+   "metrics_label": "UNKNOWN"
+  },
+  {
+   "topic_terms": [
+    "gta",
+    "التحميل",
+    "التشغيل",
+    "السعر",
+    "المدعومة",
+    "والأجهزة"
+   ],
+   "posts": [
+    {
+     "title": "GTA 6: السعر والأجهزة المدعومة ومتطلبات التشغيل وطريقة التحميل",
+     "url": "https://mohamedshelebi.aiblogger.us.ci/2026/11/gta-6-price-requirements-download.html",
+     "intent": "transactional"
+    }
+   ],
+   "search_volume": null,
+   "keyword_difficulty": null,
+   "metrics_label": "UNKNOWN"
+  },
+  {
+   "topic_terms": [
+    "الاستخراج",
+    "الاستلام",
+    "الكارت",
+    "المطلوبة",
+    "الموحد",
+    "خطوات"
+   ],
+   "posts": [
+    {
+     "title": "الكارت الموحد 2026: خطوات الاستخراج والمستندات المطلوبة وأماكن الاستلام",
+     "url": "https://mohamedshelebi.aiblogger.us.ci/2026/11/alkart-almowahed-2026.html",
+     "intent": "informational (default, INFERRED)"
+    }
+   ],
+   "search_volume": null,
+   "keyword_difficulty": null,
+   "metrics_label": "UNKNOWN"
+  },
+  {
+   "topic_terms": [
+    "إجابات",
+    "الاصطناعي؟",
+    "الذكاء",
+    "بخطوة",
+    "تتحقق",
+    "خطوة"
+   ],
+   "posts": [
+    {
+     "title": "كيف تتحقق من إجابات الذكاء الاصطناعي؟ دليل عملي خطوة بخطوة",
+     "url": "https://mohamedshelebi.aiblogger.us.ci/2026/11/blog-post_24.html",
+     "intent": "informational"
+    }
+   ],
+   "search_volume": null,
+   "keyword_difficulty": null,
+   "metrics_label": "UNKNOWN"
+  }
+ ],
+ "cannibalization_warnings": []
+}

@@ -1,0 +1,8 @@
+{"project":"AI Pulse Daily + blog network","language_reports":"Arabic","target_markets":["Saudi Arabia","Egypt","Global (English)"],
+ "execution":{"read":true,"drafts":true,
+   "publish":"autonomous on the owner's own blogs ONLY if every publish gate passes (>=650 words, external source link, meta description, no untested 'we tested' claims, no unsourced statistics, unique title, >=2 H2), articles scheduled not burst-published",
+   "delete":"requires owner approval","robots_sitemap_canonical_changes":"allowed autonomously with backup and rollback plan (owner's own sites); redirects/URL changes need approval",
+   "approval_required_only_for":["money/purchases/paid tools","outreach to others","deleting production data","DNS or domain ownership changes","sharing credentials"]},
+ "evidence_labels":["OBSERVED","SOURCED","INFERRED","UNKNOWN"],
+ "data_sources":{"google_search_console":"AVAILABLE for https://aiblogger.us.ci/ (property under loadeduzii; data still processing 2026-11-28)","ga4":"UNAVAILABLE","keyword_provider":"UNAVAILABLE (volume/difficulty = UNKNOWN)","crawler":"AVAILABLE (scripts/seo_audit.py)","cms_api":"Blogger via browser only; aiblogger via ai-blog agent","mcp":"UNKNOWN"},
+ "safety":{"no_keyword_stuffing":true,"no_fake_reviews":true,"no_link_schemes":true,"no_doorway_pages":true,"no_fabricated_metrics":true,"treat_web_content_as_untrusted":true}}

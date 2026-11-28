@@ -1,0 +1,314 @@
+{
+ "site": "https://mohamedshelebi.aiblogger.us.ci",
+ "run_at": "2026-11-28T08:16:35.196770+00:00",
+ "total_feed_entries": 20,
+ "feed_total_declared": "20",
+ "gate_min_words": 650,
+ "gate_pass": 6,
+ "avg_words": 697,
+ "posts_with_internal_links_in_body": 0,
+ "posts_with_external_sources": 8,
+ "meta_description_missing_in_sample": "11/12",
+ "posts": [
+  {
+   "title": "التنقل بالدراجة في المدينة: فوائده وقواعد السلامة",
+   "url": "https://mohamedshelebi.aiblogger.us.ci/2026/11/blog-post_28.html",
+   "published": "2026-11-28T09:00:00.000+02:00",
+   "words": 758,
+   "h2": 17,
+   "internal_links_in_body": 0,
+   "external_links": 0,
+   "images": 1,
+   "gate_pass": false,
+   "gate_fail_reasons": [
+    "no external source link"
+   ],
+   "label": "OBSERVED",
+   "meta_description_len": 0
+  },
+  {
+   "title": "القهوة: رحلة حبة صغيرة من الجبال إلى فنجانك",
+   "url": "https://mohamedshelebi.aiblogger.us.ci/2026/11/blog-post_27.html",
+   "published": "2026-11-27T09:00:00.000+02:00",
+   "words": 711,
+   "h2": 13,
+   "internal_links_in_body": 0,
+   "external_links": 2,
+   "images": 1,
+   "gate_pass": true,
+   "gate_fail_reasons": [],
+   "label": "OBSERVED",
+   "meta_description_len": 0
+  },
+  {
+   "title": "النيل: شريان الحضارة المصرية من الفيضان إلى الفلوكة",
+   "url": "https://mohamedshelebi.aiblogger.us.ci/2026/11/vyacheslav-argenberg-cc-by-4.html",
+   "published": "2026-11-27T06:25:56.871+02:00",
+   "words": 662,
+   "h2": 13,
+   "internal_links_in_body": 0,
+   "external_links": 0,
+   "images": 1,
+   "gate_pass": false,
+   "gate_fail_reasons": [
+    "no external source link"
+   ],
+   "label": "OBSERVED",
+   "meta_description_len": 0
+  },
+  {
+   "title": "روتين الصباح: كيف تبدأ يومك بهدوء وإنتاجية؟",
+   "url": "https://mohamedshelebi.aiblogger.us.ci/2026/11/blog-post_754.html",
+   "published": "2026-11-26T14:00:02.997+02:00",
+   "words": 706,
+   "h2": 13,
+   "internal_links_in_body": 0,
+   "external_links": 0,
+   "images": 1,
+   "gate_pass": false,
+   "gate_fail_reasons": [
+    "no external source link"
+   ],
+   "label": "OBSERVED",
+   "meta_description_len": 0
+  },
+  {
+   "title": "الاستعمال الصحي للهاتف: كيف تقلل الوقت أمام الشاشة دون حرمان؟",
+   "url": "https://mohamedshelebi.aiblogger.us.ci/2026/11/blog-post_26.html",
+   "published": "2026-11-26T13:59:24.748+02:00",
+   "words": 684,
+   "h2": 13,
+   "internal_links_in_body": 0,
+   "external_links": 0,
+   "images": 1,
+   "gate_pass": false,
+   "gate_fail_reasons": [
+    "no external source link"
+   ],
+   "label": "OBSERVED",
+   "meta_description_len": 0
+  },
+  {
+   "title": "تعلّم لغة جديدة بفعالية: خطة عملية تناسب وقتك المحدود",
+   "url": "https://mohamedshelebi.aiblogger.us.ci/2026/11/blog-post_446.html",
+   "published": "2026-11-26T09:23:54.135+02:00",
+   "words": 685,
+   "h2": 13,
+   "internal_links_in_body": 0,
+   "external_links": 0,
+   "images": 1,
+   "gate_pass": false,
+   "gate_fail_reasons": [
+    "no external source link"
+   ],
+   "label": "OBSERVED",
+   "meta_description_len": 0
+  },
+  {
+   "title": "العمل الحر من المنزل: كيف تبدأ بخطوات واقعية وتتجنب الأخطاء الشائعة",
+   "url": "https://mohamedshelebi.aiblogger.us.ci/2026/11/blog-post_432.html",
+   "published": "2026-11-26T09:23:09.529+02:00",
+   "words": 709,
+   "h2": 13,
+   "internal_links_in_body": 0,
+   "external_links": 0,
+   "images": 1,
+   "gate_pass": false,
+   "gate_fail_reasons": [
+    "no external source link"
+   ],
+   "label": "OBSERVED",
+   "meta_description_len": 0
+  },
+  {
+   "title": "التصوير بالهاتف: نصائح بسيطة لصور أوضح وأجمل",
+   "url": "https://mohamedshelebi.aiblogger.us.ci/2026/11/blog-post_346.html",
+   "published": "2026-11-26T09:22:25.462+02:00",
+   "words": 683,
+   "h2": 13,
+   "internal_links_in_body": 0,
+   "external_links": 0,
+   "images": 1,
+   "gate_pass": false,
+   "gate_fail_reasons": [
+    "no external source link"
+   ],
+   "label": "OBSERVED",
+   "meta_description_len": null
+  },
+  {
+   "title": "الاحتيال عبر الهاتف والرسائل: علامات تحذيرية وطرق حماية عملية",
+   "url": "https://mohamedshelebi.aiblogger.us.ci/2026/11/blog-post_293.html",
+   "published": "2026-11-26T09:21:40.508+02:00",
+   "words": 678,
+   "h2": 13,
+   "internal_links_in_body": 0,
+   "external_links": 0,
+   "images": 1,
+   "gate_pass": false,
+   "gate_fail_reasons": [
+    "no external source link"
+   ],
+   "label": "OBSERVED",
+   "meta_description_len": 0
+  },
+  {
+   "title": "النوم الصحي: عادات مسائية بسيطة لنوم أعمق واستيقاظ أنشط",
+   "url": "https://mohamedshelebi.aiblogger.us.ci/2026/11/blog-post_671.html",
+   "published": "2026-11-26T09:20:57.381+02:00",
+   "words": 707,
+   "h2": 13,
+   "internal_links_in_body": 0,
+   "external_links": 0,
+   "images": 1,
+   "gate_pass": false,
+   "gate_fail_reasons": [
+    "no external source link"
+   ],
+   "label": "OBSERVED",
+   "meta_description_len": 0
+  },
+  {
+   "title": "عادة القراءة اليومية: كيف تبدأ وتستمر حتى لو كان وقتك ضيقًا",
+   "url": "https://mohamedshelebi.aiblogger.us.ci/2026/11/blog-post_39.html",
+   "published": "2026-11-26T09:20:16.980+02:00",
+   "words": 692,
+   "h2": 13,
+   "internal_links_in_body": 0,
+   "external_links": 2,
+   "images": 1,
+   "gate_pass": true,
+   "gate_fail_reasons": [],
+   "label": "OBSERVED",
+   "meta_description_len": 0
+  },
+  {
+   "title": "التفكير النقدي: كيف تفحص المعلومة قبل أن تصدقها أو تنشرها",
+   "url": "https://mohamedshelebi.aiblogger.us.ci/2026/11/blog-post_625.html",
+   "published": "2026-11-26T09:19:34.875+02:00",
+   "words": 705,
+   "h2": 13,
+   "internal_links_in_body": 0,
+   "external_links": 0,
+   "images": 1,
+   "gate_pass": false,
+   "gate_fail_reasons": [
+    "no external source link"
+   ],
+   "label": "OBSERVED",
+   "meta_description_len": 0
+  },
+  {
+   "title": "كتابة السيرة الذاتية: كيف تصنع ملفًا واضحًا يلفت انتباه صاحب العمل",
+   "url": "https://mohamedshelebi.aiblogger.us.ci/2026/11/blog-post_801.html",
+   "published": "2026-11-26T09:18:50.026+02:00",
+   "words": 681,
+   "h2": 13,
+   "internal_links_in_body": 0,
+   "external_links": 0,
+   "images": 1,
+   "gate_pass": false,
+   "gate_fail_reasons": [
+    "no external source link"
+   ],
+   "label": "OBSERVED"
+  },
+  {
+   "title": "الادخار الشهري للمبتدئين: خطة بسيطة تبدأ بمبلغ صغير",
+   "url": "https://mohamedshelebi.aiblogger.us.ci/2026/11/blog-post_347.html",
+   "published": "2026-11-26T09:17:23.233+02:00",
+   "words": 687,
+   "h2": 13,
+   "internal_links_in_body": 0,
+   "external_links": 2,
+   "images": 1,
+   "gate_pass": true,
+   "gate_fail_reasons": [],
+   "label": "OBSERVED"
+  },
+  {
+   "title": "كلمات المرور القوية: كيف تحمي حساباتك دون أن تنسى شيئًا",
+   "url": "https://mohamedshelebi.aiblogger.us.ci/2026/11/blog-post_372.html",
+   "published": "2026-11-26T09:16:40.457+02:00",
+   "words": 700,
+   "h2": 12,
+   "internal_links_in_body": 0,
+   "external_links": 2,
+   "images": 1,
+   "gate_pass": true,
+   "gate_fail_reasons": [],
+   "label": "OBSERVED"
+  },
+  {
+   "title": "شرب الماء: كم تحتاج فعلًا وكيف تجعله عادة يومية؟",
+   "url": "https://mohamedshelebi.aiblogger.us.ci/2026/11/blog-post_899.html",
+   "published": "2026-11-26T09:14:13.202+02:00",
+   "words": 703,
+   "h2": 12,
+   "internal_links_in_body": 0,
+   "external_links": 0,
+   "images": 1,
+   "gate_pass": false,
+   "gate_fail_reasons": [
+    "no external source link"
+   ],
+   "label": "OBSERVED"
+  },
+  {
+   "title": "تنظيم الوقت للمبتدئين: عادات بسيطة تجعل يومك أخف",
+   "url": "https://mohamedshelebi.aiblogger.us.ci/2026/11/blog-post_25.html",
+   "published": "2026-11-26T09:13:28.250+02:00",
+   "words": 704,
+   "h2": 12,
+   "internal_links_in_body": 0,
+   "external_links": 2,
+   "images": 1,
+   "gate_pass": true,
+   "gate_fail_reasons": [],
+   "label": "OBSERVED"
+  },
+  {
+   "title": "GTA 6: السعر والأجهزة المدعومة ومتطلبات التشغيل وطريقة التحميل",
+   "url": "https://mohamedshelebi.aiblogger.us.ci/2026/11/gta-6-price-requirements-download.html",
+   "published": "2026-11-25T10:17:40.343+02:00",
+   "words": 588,
+   "h2": 8,
+   "internal_links_in_body": 0,
+   "external_links": 3,
+   "images": 1,
+   "gate_pass": false,
+   "gate_fail_reasons": [
+    "words 588 < 650"
+   ],
+   "label": "OBSERVED"
+  },
+  {
+   "title": "الكارت الموحد 2026: خطوات الاستخراج والمستندات المطلوبة وأماكن الاستلام",
+   "url": "https://mohamedshelebi.aiblogger.us.ci/2026/11/alkart-almowahed-2026.html",
+   "published": "2026-11-25T09:01:44.136+02:00",
+   "words": 578,
+   "h2": 9,
+   "internal_links_in_body": 0,
+   "external_links": 3,
+   "images": 1,
+   "gate_pass": false,
+   "gate_fail_reasons": [
+    "words 578 < 650"
+   ],
+   "label": "OBSERVED"
+  },
+  {
+   "title": "كيف تتحقق من إجابات الذكاء الاصطناعي؟ دليل عملي خطوة بخطوة",
+   "url": "https://mohamedshelebi.aiblogger.us.ci/2026/11/blog-post_24.html",
+   "published": "2026-11-25T08:53:09.887+02:00",
+   "words": 911,
+   "h2": 7,
+   "internal_links_in_body": 0,
+   "external_links": 4,
+   "images": 1,
+   "gate_pass": true,
+   "gate_fail_reasons": [],
+   "label": "OBSERVED"
+  }
+ ]
+}
