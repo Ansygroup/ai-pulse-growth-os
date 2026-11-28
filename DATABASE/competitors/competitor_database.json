@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-28T07:38:34.337440+00:00",
+ "updated_at": "2026-11-28T09:51:15.616068+00:00",
  "source": "tools web_search, 5 queries x 10 results",
  "competitors": [
   {
@@ -14,7 +14,7 @@
     "domain": "theaitoolbible.com",
     "reachable": true,
     "title": "The AI Tool Bible \u2014 comprehensive directory of AI tools",
-    "home_hash": "df5fb52fd230",
+    "home_hash": "d72d513ea97a",
     "sitemap_entries": 6,
     "latest_lastmod": null
    }
@@ -178,7 +178,7 @@
     "domain": "aitoolreport.org",
     "reachable": true,
     "title": "AI Tool Report: Every AI tool launch, with a verdict",
-    "home_hash": "12a23fab627c"
+    "home_hash": "d6b06401378f"
    }
   },
   {
@@ -210,7 +210,7 @@
     "domain": "ainewsandupdates.com",
     "reachable": true,
     "title": "AI Tool Reviews, Comparisons &amp; News | AI News and Updates",
-    "home_hash": "ce65125deeeb",
+    "home_hash": "b5db51c29154",
     "sitemap_entries": 5,
     "latest_lastmod": "2026-11-28T05:13:55+00:00"
    }
@@ -227,7 +227,7 @@
     "domain": "aistackdigest.com",
     "reachable": true,
     "title": "AI Stack Digest | Latest AI Tools News Reviews Comparisons 2026",
-    "home_hash": "626f2e353096",
+    "home_hash": "701b7c1d9b91",
     "sitemap_entries": 4,
     "latest_lastmod": "2026-11-13T05:01:28+00:00"
    }
@@ -270,7 +270,7 @@
     "domain": "evermx.com",
     "reachable": true,
     "title": "Evermx - AI/LLM News &amp; Analysis Platform",
-    "home_hash": "c9d9798d2211",
+    "home_hash": "c6143a0aa484",
     "sitemap_entries": 1608,
     "latest_lastmod": "2026-10-15T03:47:54.089Z"
    }
@@ -319,7 +319,7 @@
     "domain": "aitoolherald.com",
     "reachable": true,
     "title": "AI Tool Herald | Clear reporting on AI tools and models",
-    "home_hash": "92ae850947b2"
+    "home_hash": "7452b4f27627"
    }
   },
   {
@@ -462,7 +462,7 @@
     "domain": "toolversus.xyz",
     "reachable": true,
     "title": "Best AI &amp; SaaS Tool Comparisons | In-Depth Honest Reviews | ToolVersus",
-    "home_hash": "014cea233f90",
+    "home_hash": "7d794980283a",
     "sitemap_entries": 1,
     "latest_lastmod": "2026-11-19T15:19:39.923Z"
    }
@@ -528,9 +528,9 @@
     "domain": "aiweekdaily.com",
     "reachable": true,
     "title": "AI Week Daily: The AI signal, every day. Free daily AI digest",
-    "home_hash": "f73182c223ee",
-    "sitemap_entries": 41,
-    "latest_lastmod": "2026-11-27"
+    "home_hash": "1e662bb7b0e0",
+    "sitemap_entries": 42,
+    "latest_lastmod": "2026-11-28"
    }
   },
   {
@@ -564,7 +564,7 @@
     "title": "TechRadar | the technology experts",
     "home_hash": "7d2b3b1487c7",
     "sitemap_entries": 277,
-    "latest_lastmod": "2026-11-28T05:00:00Z"
+    "latest_lastmod": "2026-11-28T09:41:11Z"
    }
   },
   {
@@ -579,7 +579,7 @@
     "domain": "learn.g2.com",
     "reachable": true,
     "title": "Learn Hub | G2",
-    "home_hash": "d75bfbe9064d",
+    "home_hash": "e2b631892b04",
     "sitemap_entries": 68,
     "latest_lastmod": "2026-11-18"
    }
@@ -643,7 +643,7 @@
     "domain": "resources.rework.com",
     "reachable": true,
     "title": "Leadership &amp; Management Blog: Productivity, Project Management, Process Insights | Resources Rework Home",
-    "home_hash": "a746e3c39732",
+    "home_hash": "e150da7850ec",
     "sitemap_entries": 8,
     "latest_lastmod": "2026-10-19"
    }
@@ -707,7 +707,7 @@
     "domain": "aiindigo.com",
     "reachable": true,
     "title": "AI Indigo \u2014 Discover the Best AI Tools",
-    "home_hash": "e8104df585d9",
+    "home_hash": "ad7992e80284",
     "sitemap_entries": 21,
     "latest_lastmod": null
    }
@@ -724,7 +724,9 @@
     "domain": "toolspedia.io",
     "reachable": true,
     "title": "ToolsPedia | AI Tools, Apps &amp; Software Directory",
-    "home_hash": "ce8b541eb692"
+    "home_hash": "ce8b541eb692",
+    "sitemap_entries": 0,
+    "latest_lastmod": null
    }
   },
   {
@@ -752,7 +754,7 @@
     "domain": "aiapphunters.com",
     "reachable": true,
     "title": "Best AI tools that actually do the work, ranked daily",
-    "home_hash": "7b38518f238a",
+    "home_hash": "a85aa24fb509",
     "sitemap_entries": 1528,
     "latest_lastmod": "2026-11-15"
    }
@@ -769,7 +771,7 @@
     "domain": "agentindex.app",
     "reachable": true,
     "title": "AgentIndex - Best AI Agents, MCP Servers &amp; Agent Frameworks (2026)",
-    "home_hash": "d8eb86cc80c1",
+    "home_hash": "0daf10110835",
     "sitemap_entries": 9,
     "latest_lastmod": "2026-11-28T00:00:00.000Z"
    }
