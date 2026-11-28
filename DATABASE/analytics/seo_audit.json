@@ -1,14 +1,14 @@
 {
  "site": "https://aiblogger.us.ci",
- "run_at": "2026-11-28T07:37:36.885416+00:00",
+ "run_at": "2026-11-28T19:13:27.917093+00:00",
  "data_class": "ACTUAL",
  "sitemap": {
   "status": 200,
-  "url_count": 1723
+  "url_count": 1732
  },
  "robots": {
   "status": 200,
-  "blocks_next_assets": true,
+  "blocks_next_assets": false,
   "sitemaps": [
    "https://aiblogger.us.ci/sitemap.xml",
    "https://aiblogger.us.ci/news-sitemap.xml"
@@ -18,12 +18,8 @@
   "status": 200,
   "note": "optional convention, not a ranking factor"
  },
- "pages_checked": 44,
- "issue_counts": {
-  "title_over_70": 20,
-  "img_missing_alt": 6,
-  "description_over_170": 4
- },
+ "pages_checked": 66,
+ "issue_counts": {},
  "pages": [
   {
    "url": "https://aiblogger.us.ci/",
@@ -35,7 +31,7 @@
    "description_len": 151,
    "h1_count": 1,
    "canonical": "https://aiblogger.us.ci",
-   "words": 1627,
+   "words": 1678,
    "images": 21,
    "images_without_alt": 0,
    "robots": "index, follow",
@@ -50,16 +46,13 @@
    "url": "https://aiblogger.us.ci/news/claude-install-as-app-artifacts-mac-windows-permissions-2026",
    "status": 200,
    "final_url": "https://aiblogger.us.ci/news/claude-install-as-app-artifacts-mac-windows-permissions-2026",
-   "issues": [
-    "title_over_70",
-    "description_over_170"
-   ],
-   "title": "Claude Can Now Turn an Artifact Into a Mac or Windows App. Here Is What the Permissions Actually Allow | AI News | AI Pulse Daily",
-   "title_len": 129,
-   "description_len": 189,
+   "issues": [],
+   "title": "Claude Install as App: Mac and Windows Rules | AI Pulse Daily",
+   "title_len": 61,
+   "description_len": 141,
    "h1_count": 1,
    "canonical": "https://aiblogger.us.ci/news/claude-install-as-app-artifacts-mac-windows-permissions-2026",
-   "words": 1317,
+   "words": 1297,
    "images": 1,
    "images_without_alt": 0,
    "robots": "",
@@ -70,19 +63,36 @@
    ]
   },
   {
-   "url": "https://aiblogger.us.ci/news/microsoft-ignite-2026-copilot-home-autopilot-what-shipped",
+   "url": "https://aiblogger.us.ci/news/amazon-neptune-graph-sessions-agents-scale-to-zero-2026",
    "status": 200,
-   "final_url": "https://aiblogger.us.ci/news/microsoft-ignite-2026-copilot-home-autopilot-what-shipped",
-   "issues": [
-    "title_over_70",
-    "description_over_170"
-   ],
-   "title": "Microsoft Ignite 2026: What Copilot Shipped, What Is Still Preview, and the Cost Claims to Check | AI News | AI Pulse Daily",
-   "title_len": 123,
-   "description_len": 197,
+   "final_url": "https://aiblogger.us.ci/news/amazon-neptune-graph-sessions-agents-scale-to-zero-2026",
+   "issues": [],
+   "title": "Amazon Neptune Graph Sessions for AI Agents | AI Pulse Daily",
+   "title_len": 60,
+   "description_len": 136,
    "h1_count": 1,
-   "canonical": "https://aiblogger.us.ci/news/microsoft-ignite-2026-copilot-home-autopilot-what-shipped",
-   "words": 1156,
+   "canonical": "https://aiblogger.us.ci/news/amazon-neptune-graph-sessions-agents-scale-to-zero-2026",
+   "words": 972,
+   "images": 1,
+   "images_without_alt": 0,
+   "robots": "",
+   "jsonld_types": [
+    "WebSite",
+    "NewsArticle",
+    "BreadcrumbList"
+   ]
+  },
+  {
+   "url": "https://aiblogger.us.ci/news/gpt-6-sol-luna-api-prices-cut-50-percent-2026",
+   "status": 200,
+   "final_url": "https://aiblogger.us.ci/news/gpt-6-sol-luna-api-prices-cut-50-percent-2026",
+   "issues": [],
+   "title": "GPT-6 Sol and Luna: 50% Lower API Prices | AI Pulse Daily",
+   "title_len": 57,
+   "description_len": 123,
+   "h1_count": 1,
+   "canonical": "https://aiblogger.us.ci/news/gpt-6-sol-luna-api-prices-cut-50-percent-2026",
+   "words": 998,
    "images": 1,
    "images_without_alt": 0,
    "robots": "",
@@ -96,16 +106,113 @@
    "url": "https://aiblogger.us.ci/news/google-workspace-mcp-servers-ga-ai-agent-rules-2027-deadlines",
    "status": 200,
    "final_url": "https://aiblogger.us.ci/news/google-workspace-mcp-servers-ga-ai-agent-rules-2027-deadlines",
-   "issues": [
-    "title_over_70",
-    "description_over_170"
-   ],
-   "title": "Google Workspace Makes MCP Servers GA and Sets Rules for External AI Agents: Dates That Matter | AI News | AI Pulse Daily",
-   "title_len": 121,
-   "description_len": 173,
+   "issues": [],
+   "title": "Google Workspace MCP GA: Agent Rules, Dates | AI Pulse Daily",
+   "title_len": 60,
+   "description_len": 153,
    "h1_count": 1,
    "canonical": "https://aiblogger.us.ci/news/google-workspace-mcp-servers-ga-ai-agent-rules-2027-deadlines",
-   "words": 1111,
+   "words": 1085,
+   "images": 1,
+   "images_without_alt": 0,
+   "robots": "",
+   "jsonld_types": [
+    "WebSite",
+    "NewsArticle",
+    "BreadcrumbList"
+   ]
+  },
+  {
+   "url": "https://aiblogger.us.ci/news/microsoft-ignite-2026-copilot-home-autopilot-what-shipped",
+   "status": 200,
+   "final_url": "https://aiblogger.us.ci/news/microsoft-ignite-2026-copilot-home-autopilot-what-shipped",
+   "issues": [],
+   "title": "Microsoft Ignite 2026: What Copilot Shipped | AI Pulse Daily",
+   "title_len": 60,
+   "description_len": 151,
+   "h1_count": 1,
+   "canonical": "https://aiblogger.us.ci/news/microsoft-ignite-2026-copilot-home-autopilot-what-shipped",
+   "words": 1143,
+   "images": 1,
+   "images_without_alt": 0,
+   "robots": "",
+   "jsonld_types": [
+    "WebSite",
+    "NewsArticle",
+    "BreadcrumbList"
+   ]
+  },
+  {
+   "url": "https://aiblogger.us.ci/news/chatgpt-privacy-center-where-settings-live-2026",
+   "status": 200,
+   "final_url": "https://aiblogger.us.ci/news/chatgpt-privacy-center-where-settings-live-2026",
+   "issues": [],
+   "title": "ChatGPT Privacy Center: What It Is and Where | AI Pulse Daily",
+   "title_len": 61,
+   "description_len": 145,
+   "h1_count": 1,
+   "canonical": "https://aiblogger.us.ci/news/chatgpt-privacy-center-where-settings-live-2026",
+   "words": 1027,
+   "images": 1,
+   "images_without_alt": 0,
+   "robots": "",
+   "jsonld_types": [
+    "WebSite",
+    "NewsArticle",
+    "BreadcrumbList"
+   ]
+  },
+  {
+   "url": "https://aiblogger.us.ci/news/gpt-6-2-chat-tab-rollout-what-changed-2026",
+   "status": 200,
+   "final_url": "https://aiblogger.us.ci/news/gpt-6-2-chat-tab-rollout-what-changed-2026",
+   "issues": [],
+   "title": "GPT-6.2 in ChatGPT: Chat Tab Rollout Changes | AI Pulse Daily",
+   "title_len": 61,
+   "description_len": 156,
+   "h1_count": 1,
+   "canonical": "https://aiblogger.us.ci/news/gpt-6-2-chat-tab-rollout-what-changed-2026",
+   "words": 1055,
+   "images": 1,
+   "images_without_alt": 0,
+   "robots": "",
+   "jsonld_types": [
+    "WebSite",
+    "NewsArticle",
+    "BreadcrumbList"
+   ]
+  },
+  {
+   "url": "https://aiblogger.us.ci/news/chatgpt-workspace-agents-business-enterprise-setup-controls-2026",
+   "status": 200,
+   "final_url": "https://aiblogger.us.ci/news/chatgpt-workspace-agents-business-enterprise-setup-controls-2026",
+   "issues": [],
+   "title": "ChatGPT Workspace Agents: Setup, Sharing | AI Pulse Daily",
+   "title_len": 57,
+   "description_len": 152,
+   "h1_count": 1,
+   "canonical": "https://aiblogger.us.ci/news/chatgpt-workspace-agents-business-enterprise-setup-controls-2026",
+   "words": 1214,
+   "images": 1,
+   "images_without_alt": 0,
+   "robots": "",
+   "jsonld_types": [
+    "WebSite",
+    "NewsArticle",
+    "BreadcrumbList"
+   ]
+  },
+  {
+   "url": "https://aiblogger.us.ci/news/chatgpt-meetings-plugin-mac-notes-consent-privacy-2026",
+   "status": 200,
+   "final_url": "https://aiblogger.us.ci/news/chatgpt-meetings-plugin-mac-notes-consent-privacy-2026",
+   "issues": [],
+   "title": "ChatGPT Meetings Plugin: Mac Notes and Privacy | AI Pulse Daily",
+   "title_len": 63,
+   "description_len": 135,
+   "h1_count": 1,
+   "canonical": "https://aiblogger.us.ci/news/chatgpt-meetings-plugin-mac-notes-consent-privacy-2026",
+   "words": 1079,
    "images": 1,
    "images_without_alt": 0,
    "robots": "",
@@ -125,7 +232,7 @@
    "description_len": 104,
    "h1_count": 1,
    "canonical": "https://aiblogger.us.ci/news",
-   "words": 2729,
+   "words": 2864,
    "images": 0,
    "images_without_alt": 0,
    "robots": "index, follow",
@@ -135,18 +242,76 @@
    ]
   },
   {
-   "url": "https://aiblogger.us.ci/news/gpt-6-2-chat-tab-rollout-what-changed-2026",
+   "url": "https://aiblogger.us.ci/news/claude-mcp-skills-tasks-elicitation-beta-2026",
    "status": 200,
-   "final_url": "https://aiblogger.us.ci/news/gpt-6-2-chat-tab-rollout-what-changed-2026",
-   "issues": [
-    "title_over_70"
-   ],
-   "title": "GPT-6.2 Reaches the ChatGPT Chat Tab: What OpenAI Says Improved, and What It Doesn't | AI News | AI Pulse Daily",
-   "title_len": 111,
-   "description_len": 164,
+   "final_url": "https://aiblogger.us.ci/news/claude-mcp-skills-tasks-elicitation-beta-2026",
+   "issues": [],
+   "title": "Claude MCP Skills, Tasks and Elicitation | AI Pulse Daily",
+   "title_len": 57,
+   "description_len": 119,
    "h1_count": 1,
-   "canonical": "https://aiblogger.us.ci/news/gpt-6-2-chat-tab-rollout-what-changed-2026",
-   "words": 1057,
+   "canonical": "https://aiblogger.us.ci/news/claude-mcp-skills-tasks-elicitation-beta-2026",
+   "words": 1337,
+   "images": 1,
+   "images_without_alt": 0,
+   "robots": "",
+   "jsonld_types": [
+    "WebSite",
+    "NewsArticle",
+    "BreadcrumbList"
+   ]
+  },
+  {
+   "url": "https://aiblogger.us.ci/news/gemini-4-neon-pricing-context-availability-2026",
+   "status": 200,
+   "final_url": "https://aiblogger.us.ci/news/gemini-4-neon-pricing-context-availability-2026",
+   "issues": [],
+   "title": "Gemini 4 Neon: Price, Context Window and Who | AI Pulse Daily",
+   "title_len": 61,
+   "description_len": 140,
+   "h1_count": 1,
+   "canonical": "https://aiblogger.us.ci/news/gemini-4-neon-pricing-context-availability-2026",
+   "words": 1122,
+   "images": 1,
+   "images_without_alt": 0,
+   "robots": "",
+   "jsonld_types": [
+    "WebSite",
+    "NewsArticle",
+    "BreadcrumbList"
+   ]
+  },
+  {
+   "url": "https://aiblogger.us.ci/news/chatgpt-work-documents-spreadsheets-presentations-templates-2026",
+   "status": 200,
+   "final_url": "https://aiblogger.us.ci/news/chatgpt-work-documents-spreadsheets-presentations-templates-2026",
+   "issues": [],
+   "title": "ChatGPT Work: Docs, Sheets | AI Pulse Daily",
+   "title_len": 43,
+   "description_len": 146,
+   "h1_count": 1,
+   "canonical": "https://aiblogger.us.ci/news/chatgpt-work-documents-spreadsheets-presentations-templates-2026",
+   "words": 1212,
+   "images": 1,
+   "images_without_alt": 0,
+   "robots": "",
+   "jsonld_types": [
+    "WebSite",
+    "NewsArticle",
+    "BreadcrumbList"
+   ]
+  },
+  {
+   "url": "https://aiblogger.us.ci/news/chatgpt-sites-build-publish-websites-plans-limits-2026",
+   "status": 200,
+   "final_url": "https://aiblogger.us.ci/news/chatgpt-sites-build-publish-websites-plans-limits-2026",
+   "issues": [],
+   "title": "ChatGPT Sites: Plans, Limits and How It Works | AI Pulse Daily",
+   "title_len": 62,
+   "description_len": 149,
+   "h1_count": 1,
+   "canonical": "https://aiblogger.us.ci/news/chatgpt-sites-build-publish-websites-plans-limits-2026",
+   "words": 981,
    "images": 1,
    "images_without_alt": 0,
    "robots": "",
@@ -160,16 +325,13 @@
    "url": "https://aiblogger.us.ci/news/anthropic-rust-messages-api-migration-verification-2026",
    "status": 200,
    "final_url": "https://aiblogger.us.ci/news/anthropic-rust-messages-api-migration-verification-2026",
-   "issues": [
-    "title_over_70",
-    "description_over_170"
-   ],
-   "title": "Anthropic Moved Its Messages API From Python to Rust. The Hard Part Was Proving It Worked | AI News | AI Pulse Daily",
-   "title_len": 116,
-   "description_len": 190,
+   "issues": [],
+   "title": "Anthropic Rust Messages API Migration | AI Pulse Daily",
+   "title_len": 54,
+   "description_len": 140,
    "h1_count": 1,
    "canonical": "https://aiblogger.us.ci/news/anthropic-rust-messages-api-migration-verification-2026",
-   "words": 1417,
+   "words": 1405,
    "images": 1,
    "images_without_alt": 0,
    "robots": "",
@@ -189,7 +351,7 @@
    "description_len": 135,
    "h1_count": 1,
    "canonical": "https://aiblogger.us.ci/reviews",
-   "words": 1251,
+   "words": 1223,
    "images": 24,
    "images_without_alt": 0,
    "robots": "index, follow",
@@ -203,15 +365,13 @@
    "url": "https://aiblogger.us.ci/best",
    "status": 200,
    "final_url": "https://aiblogger.us.ci/best",
-   "issues": [
-    "title_over_70"
-   ],
-   "title": "Best AI Tools 2026: Top Picks by Job, With Prices Checked 27 Nov 2026 | AI Pulse Daily",
-   "title_len": 86,
+   "issues": [],
+   "title": "Best AI Tools 2026: Top Picks by Job and Price | AI Pulse Daily",
+   "title_len": 63,
    "description_len": 142,
    "h1_count": 1,
    "canonical": "https://aiblogger.us.ci/best",
-   "words": 1836,
+   "words": 1893,
    "images": 24,
    "images_without_alt": 0,
    "robots": "index, follow",
@@ -253,7 +413,7 @@
    "description_len": 124,
    "h1_count": 1,
    "canonical": "https://aiblogger.us.ci/tutorials",
-   "words": 1208,
+   "words": 1246,
    "images": 24,
    "images_without_alt": 0,
    "robots": "index, follow",
@@ -267,9 +427,7 @@
    "url": "https://aiblogger.us.ci/about",
    "status": 200,
    "final_url": "https://aiblogger.us.ci/about",
-   "issues": [
-    "img_missing_alt"
-   ],
+   "issues": [],
    "title": "About AI Pulse Daily | AI Pulse Daily",
    "title_len": 37,
    "description_len": 109,
@@ -277,7 +435,7 @@
    "canonical": "https://aiblogger.us.ci/about",
    "words": 421,
    "images": 1,
-   "images_without_alt": 1,
+   "images_without_alt": 0,
    "robots": "index, follow",
    "jsonld_types": [
     "WebSite",
@@ -289,17 +447,15 @@
    "url": "https://aiblogger.us.ci/authors/ai-pulse-editorial",
    "status": 200,
    "final_url": "https://aiblogger.us.ci/authors/ai-pulse-editorial",
-   "issues": [
-    "img_missing_alt"
-   ],
+   "issues": [],
    "title": "AI Pulse Editorial: about the byline | AI Pulse Daily",
    "title_len": 53,
    "description_len": 121,
    "h1_count": 1,
    "canonical": "https://aiblogger.us.ci/authors/ai-pulse-editorial",
-   "words": 372,
+   "words": 379,
    "images": 1,
-   "images_without_alt": 1,
+   "images_without_alt": 0,
    "robots": "index, follow",
    "jsonld_types": [
     "WebSite",
@@ -311,9 +467,7 @@
    "url": "https://aiblogger.us.ci/contact",
    "status": 200,
    "final_url": "https://aiblogger.us.ci/contact",
-   "issues": [
-    "img_missing_alt"
-   ],
+   "issues": [],
    "title": "Contact | AI Pulse Daily",
    "title_len": 24,
    "description_len": 66,
@@ -321,7 +475,7 @@
    "canonical": "https://aiblogger.us.ci/contact",
    "words": 211,
    "images": 1,
-   "images_without_alt": 1,
+   "images_without_alt": 0,
    "robots": "index, follow",
    "jsonld_types": [
     "WebSite"
@@ -331,9 +485,7 @@
    "url": "https://aiblogger.us.ci/privacy",
    "status": 200,
    "final_url": "https://aiblogger.us.ci/privacy",
-   "issues": [
-    "img_missing_alt"
-   ],
+   "issues": [],
    "title": "Privacy Policy | AI Pulse Daily",
    "title_len": 31,
    "description_len": 93,
@@ -341,7 +493,7 @@
    "canonical": "https://aiblogger.us.ci/privacy",
    "words": 437,
    "images": 1,
-   "images_without_alt": 1,
+   "images_without_alt": 0,
    "robots": "index, follow",
    "jsonld_types": [
     "WebSite"
@@ -351,9 +503,7 @@
    "url": "https://aiblogger.us.ci/terms",
    "status": 200,
    "final_url": "https://aiblogger.us.ci/terms",
-   "issues": [
-    "img_missing_alt"
-   ],
+   "issues": [],
    "title": "Terms of Service | AI Pulse Daily",
    "title_len": 33,
    "description_len": 75,
@@ -361,7 +511,7 @@
    "canonical": "https://aiblogger.us.ci/terms",
    "words": 352,
    "images": 1,
-   "images_without_alt": 1,
+   "images_without_alt": 0,
    "robots": "index, follow",
    "jsonld_types": [
     "WebSite"
@@ -371,9 +521,7 @@
    "url": "https://aiblogger.us.ci/disclaimer",
    "status": 200,
    "final_url": "https://aiblogger.us.ci/disclaimer",
-   "issues": [
-    "img_missing_alt"
-   ],
+   "issues": [],
    "title": "Disclaimer | AI Pulse Daily",
    "title_len": 27,
    "description_len": 104,
@@ -381,7 +529,7 @@
    "canonical": "https://aiblogger.us.ci/disclaimer",
    "words": 354,
    "images": 1,
-   "images_without_alt": 1,
+   "images_without_alt": 0,
    "robots": "index, follow",
    "jsonld_types": [
     "WebSite"
@@ -406,46 +554,6 @@
    ]
   },
   {
-   "url": "https://aiblogger.us.ci/topics/ai-chatbots-comparison",
-   "status": 200,
-   "final_url": "https://aiblogger.us.ci/topics/ai-chatbots-comparison",
-   "issues": [],
-   "title": "AI Chatbots & Assistants — Guides & Comparisons 2026 | AI Pulse Daily",
-   "title_len": 69,
-   "description_len": 110,
-   "h1_count": 1,
-   "canonical": "https://aiblogger.us.ci/topics/ai-chatbots-comparison",
-   "words": 27624,
-   "images": 0,
-   "images_without_alt": 0,
-   "robots": "index, follow",
-   "jsonld_types": [
-    "WebSite",
-    "BreadcrumbList"
-   ]
-  },
-  {
-   "url": "https://aiblogger.us.ci/topics/ai-voice-audio",
-   "status": 200,
-   "final_url": "https://aiblogger.us.ci/topics/ai-voice-audio",
-   "issues": [
-    "title_over_70"
-   ],
-   "title": "AI Voice & Music Generation — Guides & Comparisons 2026 | AI Pulse Daily",
-   "title_len": 72,
-   "description_len": 137,
-   "h1_count": 1,
-   "canonical": "https://aiblogger.us.ci/topics/ai-voice-audio",
-   "words": 6155,
-   "images": 0,
-   "images_without_alt": 0,
-   "robots": "index, follow",
-   "jsonld_types": [
-    "WebSite",
-    "BreadcrumbList"
-   ]
-  },
-  {
    "url": "https://aiblogger.us.ci/topics",
    "status": 200,
    "final_url": "https://aiblogger.us.ci/topics",
@@ -465,16 +573,16 @@
    ]
   },
   {
-   "url": "https://aiblogger.us.ci/topics/ai-coding-tools",
+   "url": "https://aiblogger.us.ci/topics/ai-image-generation",
    "status": 200,
-   "final_url": "https://aiblogger.us.ci/topics/ai-coding-tools",
+   "final_url": "https://aiblogger.us.ci/topics/ai-image-generation",
    "issues": [],
-   "title": "AI Coding Assistants — Guides & Comparisons 2026 | AI Pulse Daily",
-   "title_len": 65,
-   "description_len": 134,
+   "title": "AI Image Generators Guides 2026 | AI Pulse Daily",
+   "title_len": 48,
+   "description_len": 125,
    "h1_count": 1,
-   "canonical": "https://aiblogger.us.ci/topics/ai-coding-tools",
-   "words": 8256,
+   "canonical": "https://aiblogger.us.ci/topics/ai-image-generation",
+   "words": 4729,
    "images": 0,
    "images_without_alt": 0,
    "robots": "index, follow",
@@ -487,15 +595,32 @@
    "url": "https://aiblogger.us.ci/topics/ai-productivity-tools",
    "status": 200,
    "final_url": "https://aiblogger.us.ci/topics/ai-productivity-tools",
-   "issues": [
-    "title_over_70"
-   ],
-   "title": "AI Productivity & Workflow — Guides & Comparisons 2026 | AI Pulse Daily",
-   "title_len": 71,
+   "issues": [],
+   "title": "AI Productivity & Workflow Guides 2026 | AI Pulse Daily",
+   "title_len": 55,
    "description_len": 118,
    "h1_count": 1,
    "canonical": "https://aiblogger.us.ci/topics/ai-productivity-tools",
-   "words": 41074,
+   "words": 41220,
+   "images": 0,
+   "images_without_alt": 0,
+   "robots": "index, follow",
+   "jsonld_types": [
+    "WebSite",
+    "BreadcrumbList"
+   ]
+  },
+  {
+   "url": "https://aiblogger.us.ci/topics/ai-video-production",
+   "status": 200,
+   "final_url": "https://aiblogger.us.ci/topics/ai-video-production",
+   "issues": [],
+   "title": "AI Video Tools & Production Guides 2026 | AI Pulse Daily",
+   "title_len": 56,
+   "description_len": 130,
+   "h1_count": 1,
+   "canonical": "https://aiblogger.us.ci/topics/ai-video-production",
+   "words": 7335,
    "images": 0,
    "images_without_alt": 0,
    "robots": "index, follow",
@@ -509,12 +634,12 @@
    "status": 200,
    "final_url": "https://aiblogger.us.ci/topics/ai-content-creation",
    "issues": [],
-   "title": "AI Content Creation Tools — Guides & Comparisons 2026 | AI Pulse Daily",
-   "title_len": 70,
+   "title": "AI Content Creation Tools Guides 2026 | AI Pulse Daily",
+   "title_len": 54,
    "description_len": 144,
    "h1_count": 1,
    "canonical": "https://aiblogger.us.ci/topics/ai-content-creation",
-   "words": 11848,
+   "words": 11845,
    "images": 0,
    "images_without_alt": 0,
    "robots": "index, follow",
@@ -524,62 +649,92 @@
    ]
   },
   {
-   "url": "https://aiblogger.us.ci/posts/best-noise-cancelling-headphones-2026",
+   "url": "https://aiblogger.us.ci/topics/ai-chatbots-comparison",
    "status": 200,
-   "final_url": "https://aiblogger.us.ci/posts/best-noise-cancelling-headphones-2026",
+   "final_url": "https://aiblogger.us.ci/topics/ai-chatbots-comparison",
    "issues": [],
-   "title": "Best Noise-Cancelling Headphones for Deep Work 2026 | AI Pulse Daily",
-   "title_len": 68,
-   "description_len": 148,
+   "title": "AI Chatbots & Assistants Guides 2026 | AI Pulse Daily",
+   "title_len": 53,
+   "description_len": 110,
    "h1_count": 1,
-   "canonical": "https://aiblogger.us.ci/posts/best-noise-cancelling-headphones-2026",
-   "words": 1420,
-   "images": 8,
+   "canonical": "https://aiblogger.us.ci/topics/ai-chatbots-comparison",
+   "words": 28120,
+   "images": 0,
    "images_without_alt": 0,
-   "robots": "",
+   "robots": "index, follow",
    "jsonld_types": [
     "WebSite",
-    "Article",
-    "FAQPage",
-    "HowTo",
     "BreadcrumbList"
    ]
   },
   {
-   "url": "https://aiblogger.us.ci/posts/best-ai-tools-for-productivity-2026",
+   "url": "https://aiblogger.us.ci/topics/ai-voice-audio",
    "status": 200,
-   "final_url": "https://aiblogger.us.ci/posts/best-ai-tools-for-productivity-2026",
+   "final_url": "https://aiblogger.us.ci/topics/ai-voice-audio",
    "issues": [],
-   "title": "Best AI tools for productivity 2026 | AI Pulse Daily",
+   "title": "AI Voice & Music Generation Guides 2026 | AI Pulse Daily",
+   "title_len": 56,
+   "description_len": 137,
+   "h1_count": 1,
+   "canonical": "https://aiblogger.us.ci/topics/ai-voice-audio",
+   "words": 6152,
+   "images": 0,
+   "images_without_alt": 0,
+   "robots": "index, follow",
+   "jsonld_types": [
+    "WebSite",
+    "BreadcrumbList"
+   ]
+  },
+  {
+   "url": "https://aiblogger.us.ci/topics/ai-coding-tools",
+   "status": 200,
+   "final_url": "https://aiblogger.us.ci/topics/ai-coding-tools",
+   "issues": [],
+   "title": "AI Coding Assistants Guides 2026 | AI Pulse Daily",
+   "title_len": 49,
+   "description_len": 134,
+   "h1_count": 1,
+   "canonical": "https://aiblogger.us.ci/topics/ai-coding-tools",
+   "words": 8550,
+   "images": 0,
+   "images_without_alt": 0,
+   "robots": "index, follow",
+   "jsonld_types": [
+    "WebSite",
+    "BreadcrumbList"
+   ]
+  },
+  {
+   "url": "https://aiblogger.us.ci/topics/ai-marketing-seo",
+   "status": 200,
+   "final_url": "https://aiblogger.us.ci/topics/ai-marketing-seo",
+   "issues": [],
+   "title": "AI for Marketing & SEO Guides 2026 | AI Pulse Daily",
+   "title_len": 51,
+   "description_len": 129,
+   "h1_count": 1,
+   "canonical": "https://aiblogger.us.ci/topics/ai-marketing-seo",
+   "words": 17937,
+   "images": 0,
+   "images_without_alt": 0,
+   "robots": "index, follow",
+   "jsonld_types": [
+    "WebSite",
+    "BreadcrumbList"
+   ]
+  },
+  {
+   "url": "https://aiblogger.us.ci/posts/best-ai-tools-suno-for-doctors-2026",
+   "status": 200,
+   "final_url": "https://aiblogger.us.ci/posts/best-ai-tools-suno-for-doctors-2026",
+   "issues": [],
+   "title": "Best AI Tools Suno for Doctors 2026 | AI Pulse Daily",
    "title_len": 52,
-   "description_len": 165,
+   "description_len": 151,
    "h1_count": 1,
-   "canonical": "https://aiblogger.us.ci/posts/best-ai-tools-for-productivity-2026",
-   "words": 1188,
-   "images": 8,
-   "images_without_alt": 0,
-   "robots": "",
-   "jsonld_types": [
-    "WebSite",
-    "Article",
-    "FAQPage",
-    "HowTo",
-    "BreadcrumbList"
-   ]
-  },
-  {
-   "url": "https://aiblogger.us.ci/posts/chatgpt-vs-chatgpt-2026",
-   "status": 200,
-   "final_url": "https://aiblogger.us.ci/posts/chatgpt-vs-chatgpt-2026",
-   "issues": [
-    "title_over_70"
-   ],
-   "title": "ChatGPT vs ChatGPT 2026: The Ultimate Feature Showdown | AI Pulse Daily",
-   "title_len": 71,
-   "description_len": 131,
-   "h1_count": 1,
-   "canonical": "https://aiblogger.us.ci/posts/chatgpt-vs-chatgpt-2026",
-   "words": 2435,
+   "canonical": "https://aiblogger.us.ci/posts/best-ai-tools-suno-for-doctors-2026",
+   "words": 2579,
    "images": 7,
    "images_without_alt": 0,
    "robots": "",
@@ -591,39 +746,58 @@
    ]
   },
   {
-   "url": "https://aiblogger.us.ci/posts/grammarly-for-teams-2026-review",
+   "url": "https://aiblogger.us.ci/posts/descript-alternatives-2026",
    "status": 200,
-   "final_url": "https://aiblogger.us.ci/posts/grammarly-for-teams-2026-review",
-   "issues": [
-    "title_over_70"
-   ],
-   "title": "Grammarly for Teams 2026 Review: Is It Still Worth It? | AI Pulse Daily",
-   "title_len": 71,
-   "description_len": 164,
-   "h1_count": 1,
-   "canonical": "https://aiblogger.us.ci/posts/grammarly-for-teams-2026-review",
-   "words": 2265,
-   "images": 7,
-   "images_without_alt": 0,
-   "robots": "",
-   "jsonld_types": [
-    "WebSite",
-    "Article",
-    "FAQPage",
-    "BreadcrumbList"
-   ]
-  },
-  {
-   "url": "https://aiblogger.us.ci/posts/chatgpt-setup-guide-2026",
-   "status": 200,
-   "final_url": "https://aiblogger.us.ci/posts/chatgpt-setup-guide-2026",
+   "final_url": "https://aiblogger.us.ci/posts/descript-alternatives-2026",
    "issues": [],
-   "title": "ChatGPT Setup Guide 2026: Step‑by‑Step for Every User | AI Pulse Daily",
-   "title_len": 70,
+   "title": "Descript Alternatives 2026 | AI Pulse Daily",
+   "title_len": 43,
    "description_len": 159,
    "h1_count": 1,
-   "canonical": "https://aiblogger.us.ci/posts/chatgpt-setup-guide-2026",
-   "words": 2854,
+   "canonical": "https://aiblogger.us.ci/posts/descript-alternatives-2026",
+   "words": 2756,
+   "images": 7,
+   "images_without_alt": 0,
+   "robots": "",
+   "jsonld_types": [
+    "WebSite",
+    "Article",
+    "FAQPage",
+    "BreadcrumbList"
+   ]
+  },
+  {
+   "url": "https://aiblogger.us.ci/posts/n8n-vs-chatgpt-2026",
+   "status": 200,
+   "final_url": "https://aiblogger.us.ci/posts/n8n-vs-chatgpt-2026",
+   "issues": [],
+   "title": "n8n vs ChatGPT 2026: In‑Depth Comparison | AI Pulse Daily",
+   "title_len": 57,
+   "description_len": 146,
+   "h1_count": 1,
+   "canonical": "https://aiblogger.us.ci/posts/n8n-vs-chatgpt-2026",
+   "words": 2653,
+   "images": 7,
+   "images_without_alt": 0,
+   "robots": "",
+   "jsonld_types": [
+    "WebSite",
+    "Article",
+    "FAQPage",
+    "BreadcrumbList"
+   ]
+  },
+  {
+   "url": "https://aiblogger.us.ci/posts/copilot-alternatives-2026",
+   "status": 200,
+   "final_url": "https://aiblogger.us.ci/posts/copilot-alternatives-2026",
+   "issues": [],
+   "title": "copilot alternatives 2026 Guide | AI Pulse Daily",
+   "title_len": 48,
+   "description_len": 144,
+   "h1_count": 1,
+   "canonical": "https://aiblogger.us.ci/posts/copilot-alternatives-2026",
+   "words": 2465,
    "images": 7,
    "images_without_alt": 0,
    "robots": "",
@@ -636,17 +810,38 @@
    ]
   },
   {
-   "url": "https://aiblogger.us.ci/posts/best-ai-driven-landing-page-ab-testing-tools-2026",
+   "url": "https://aiblogger.us.ci/posts/best-ai-midjourney-tools-for-doctors-2026",
    "status": 200,
-   "final_url": "https://aiblogger.us.ci/posts/best-ai-driven-landing-page-ab-testing-tools-2026",
+   "final_url": "https://aiblogger.us.ci/posts/best-ai-midjourney-tools-for-doctors-2026",
    "issues": [],
-   "title": "Best AI‑Driven Landing Page A/B Testing Tools 2026 | AI Pulse Daily",
-   "title_len": 67,
-   "description_len": 163,
+   "title": "Best AI Midjourney Tools for Doctors 2026 | AI Pulse Daily",
+   "title_len": 58,
+   "description_len": 149,
    "h1_count": 1,
-   "canonical": "https://aiblogger.us.ci/posts/best-ai-driven-landing-page-ab-testing-tools-2026",
-   "words": 2325,
+   "canonical": "https://aiblogger.us.ci/posts/best-ai-midjourney-tools-for-doctors-2026",
+   "words": 2623,
    "images": 7,
+   "images_without_alt": 0,
+   "robots": "",
+   "jsonld_types": [
+    "WebSite",
+    "Article",
+    "FAQPage",
+    "BreadcrumbList"
+   ]
+  },
+  {
+   "url": "https://aiblogger.us.ci/posts/chatgpt-for-small-business",
+   "status": 200,
+   "final_url": "https://aiblogger.us.ci/posts/chatgpt-for-small-business",
+   "issues": [],
+   "title": "ChatGPT for Small Business | AI Pulse Daily",
+   "title_len": 43,
+   "description_len": 156,
+   "h1_count": 1,
+   "canonical": "https://aiblogger.us.ci/posts/chatgpt-for-small-business",
+   "words": 1479,
+   "images": 10,
    "images_without_alt": 0,
    "robots": "",
    "jsonld_types": [
@@ -655,6 +850,238 @@
     "FAQPage",
     "HowTo",
     "BreadcrumbList"
+   ]
+  },
+  {
+   "url": "https://aiblogger.us.ci/posts/best-ai-notebooklm-tools-for-lawyers-2026",
+   "status": 200,
+   "final_url": "https://aiblogger.us.ci/posts/best-ai-notebooklm-tools-for-lawyers-2026",
+   "issues": [],
+   "title": "Best AI NotebookLM Tools for Lawyers 2026 – | AI Pulse Daily",
+   "title_len": 60,
+   "description_len": 146,
+   "h1_count": 1,
+   "canonical": "https://aiblogger.us.ci/posts/best-ai-notebooklm-tools-for-lawyers-2026",
+   "words": 2669,
+   "images": 7,
+   "images_without_alt": 0,
+   "robots": "",
+   "jsonld_types": [
+    "WebSite",
+    "Article",
+    "FAQPage",
+    "BreadcrumbList"
+   ]
+  },
+  {
+   "url": "https://aiblogger.us.ci/posts/how-to-write-youtube-scripts-with-ai-2026",
+   "status": 200,
+   "final_url": "https://aiblogger.us.ci/posts/how-to-write-youtube-scripts-with-ai-2026",
+   "issues": [],
+   "title": "Write YouTube Scripts with AI 2026 | AI Pulse Daily",
+   "title_len": 51,
+   "description_len": 151,
+   "h1_count": 1,
+   "canonical": "https://aiblogger.us.ci/posts/how-to-write-youtube-scripts-with-ai-2026",
+   "words": 1768,
+   "images": 7,
+   "images_without_alt": 0,
+   "robots": "",
+   "jsonld_types": [
+    "WebSite",
+    "Article",
+    "FAQPage",
+    "Product",
+    "HowTo",
+    "BreadcrumbList"
+   ]
+  },
+  {
+   "url": "https://aiblogger.us.ci/posts/qa-how-do-i-build-my-own-ai-agent-stack-in-2026",
+   "status": 200,
+   "final_url": "https://aiblogger.us.ci/posts/qa-how-do-i-build-my-own-ai-agent-stack-in-2026",
+   "issues": [],
+   "title": "How do I build my own AI agent stack in 2026? | AI Pulse Daily",
+   "title_len": 62,
+   "description_len": 148,
+   "h1_count": 1,
+   "canonical": "https://aiblogger.us.ci/posts/qa-how-do-i-build-my-own-ai-agent-stack-in-2026",
+   "words": 1600,
+   "images": 9,
+   "images_without_alt": 0,
+   "robots": "",
+   "jsonld_types": [
+    "WebSite",
+    "Article",
+    "FAQPage",
+    "HowTo",
+    "BreadcrumbList"
+   ]
+  },
+  {
+   "url": "https://aiblogger.us.ci/posts/best-ai-tools-otter-for-podcasters-2026-expert-review",
+   "status": 200,
+   "final_url": "https://aiblogger.us.ci/posts/best-ai-tools-otter-for-podcasters-2026-expert-review",
+   "issues": [],
+   "title": "Best AI Tools Otter for Podcasters 2026 | AI Pulse Daily",
+   "title_len": 56,
+   "description_len": 158,
+   "h1_count": 1,
+   "canonical": "https://aiblogger.us.ci/posts/best-ai-tools-otter-for-podcasters-2026-expert-review",
+   "words": 3031,
+   "images": 7,
+   "images_without_alt": 0,
+   "robots": "",
+   "jsonld_types": [
+    "WebSite",
+    "Article",
+    "FAQPage",
+    "BreadcrumbList"
+   ]
+  },
+  {
+   "url": "https://aiblogger.us.ci/posts/pinecone-for-teams-2026-review",
+   "status": 200,
+   "final_url": "https://aiblogger.us.ci/posts/pinecone-for-teams-2026-review",
+   "issues": [],
+   "title": "Pinecone for Teams 2026 Review | AI Pulse Daily",
+   "title_len": 47,
+   "description_len": 146,
+   "h1_count": 1,
+   "canonical": "https://aiblogger.us.ci/posts/pinecone-for-teams-2026-review",
+   "words": 2801,
+   "images": 7,
+   "images_without_alt": 0,
+   "robots": "",
+   "jsonld_types": [
+    "WebSite",
+    "Article",
+    "FAQPage",
+    "BreadcrumbList"
+   ]
+  },
+  {
+   "url": "https://aiblogger.us.ci/posts/ai-etsy-print-on-demand-designs-2026",
+   "status": 200,
+   "final_url": "https://aiblogger.us.ci/posts/ai-etsy-print-on-demand-designs-2026",
+   "issues": [],
+   "title": "AI Designs for Etsy Print on Demand | AI Pulse Daily",
+   "title_len": 52,
+   "description_len": 133,
+   "h1_count": 1,
+   "canonical": "https://aiblogger.us.ci/posts/ai-etsy-print-on-demand-designs-2026",
+   "words": 1701,
+   "images": 7,
+   "images_without_alt": 0,
+   "robots": "",
+   "jsonld_types": [
+    "WebSite",
+    "Article",
+    "BreadcrumbList"
+   ]
+  },
+  {
+   "url": "https://aiblogger.us.ci/posts/runway-vs-zapier-2026",
+   "status": 200,
+   "final_url": "https://aiblogger.us.ci/posts/runway-vs-zapier-2026",
+   "issues": [],
+   "title": "Runway vs Zapier 2026: Feature & Pricing | AI Pulse Daily",
+   "title_len": 57,
+   "description_len": 158,
+   "h1_count": 1,
+   "canonical": "https://aiblogger.us.ci/posts/runway-vs-zapier-2026",
+   "words": 2702,
+   "images": 7,
+   "images_without_alt": 0,
+   "robots": "",
+   "jsonld_types": [
+    "WebSite",
+    "Article",
+    "FAQPage",
+    "BreadcrumbList"
+   ]
+  },
+  {
+   "url": "https://aiblogger.us.ci/posts/best-ai-copilot-tools-developers-2026",
+   "status": 200,
+   "final_url": "https://aiblogger.us.ci/posts/best-ai-copilot-tools-developers-2026",
+   "issues": [],
+   "title": "Best AI Copilot Tools for Developers 2026 – Top | AI Pulse Daily",
+   "title_len": 64,
+   "description_len": 158,
+   "h1_count": 1,
+   "canonical": "https://aiblogger.us.ci/posts/best-ai-copilot-tools-developers-2026",
+   "words": 2486,
+   "images": 7,
+   "images_without_alt": 0,
+   "robots": "",
+   "jsonld_types": [
+    "WebSite",
+    "Article",
+    "FAQPage",
+    "BreadcrumbList"
+   ]
+  },
+  {
+   "url": "https://aiblogger.us.ci/posts/jasper-vs-claude",
+   "status": 200,
+   "final_url": "https://aiblogger.us.ci/posts/jasper-vs-claude",
+   "issues": [],
+   "title": "Jasper vs Claude 2026: Ultimate AI Writing | AI Pulse Daily",
+   "title_len": 59,
+   "description_len": 139,
+   "h1_count": 1,
+   "canonical": "https://aiblogger.us.ci/posts/jasper-vs-claude",
+   "words": 1626,
+   "images": 8,
+   "images_without_alt": 0,
+   "robots": "",
+   "jsonld_types": [
+    "WebSite",
+    "Article",
+    "FAQPage",
+    "HowTo",
+    "BreadcrumbList"
+   ]
+  },
+  {
+   "url": "https://aiblogger.us.ci/category/q-a",
+   "status": 200,
+   "final_url": "https://aiblogger.us.ci/category/q-a",
+   "issues": [],
+   "title": "AI Q&A: Short Answers to Common Questions | AI Pulse Daily",
+   "title_len": 58,
+   "description_len": 97,
+   "h1_count": 1,
+   "canonical": "https://aiblogger.us.ci/category/q-a",
+   "words": 1268,
+   "images": 24,
+   "images_without_alt": 0,
+   "robots": "index, follow",
+   "jsonld_types": [
+    "WebSite",
+    "BreadcrumbList",
+    "CollectionPage"
+   ]
+  },
+  {
+   "url": "https://aiblogger.us.ci/category/ai-news",
+   "status": 200,
+   "final_url": "https://aiblogger.us.ci/category/ai-news",
+   "issues": [],
+   "title": "AI News: Launches, Pricing and Policy | AI Pulse Daily",
+   "title_len": 54,
+   "description_len": 143,
+   "h1_count": 1,
+   "canonical": "https://aiblogger.us.ci/category/ai-news",
+   "words": 1535,
+   "images": 24,
+   "images_without_alt": 0,
+   "robots": "index, follow",
+   "jsonld_types": [
+    "WebSite",
+    "BreadcrumbList",
+    "CollectionPage"
    ]
   },
   {
@@ -662,76 +1089,12 @@
    "status": 200,
    "final_url": "https://aiblogger.us.ci/category/tutorials",
    "issues": [],
-   "title": "AI Tutorials: Step-by-Step Guides for Everyday Work | AI Pulse Daily",
-   "title_len": 68,
+   "title": "AI Tutorials: Step-by-Step Guides | AI Pulse Daily",
+   "title_len": 50,
    "description_len": 103,
    "h1_count": 1,
    "canonical": "https://aiblogger.us.ci/category/tutorials",
-   "words": 1242,
-   "images": 24,
-   "images_without_alt": 0,
-   "robots": "index, follow",
-   "jsonld_types": [
-    "WebSite",
-    "BreadcrumbList",
-    "CollectionPage"
-   ]
-  },
-  {
-   "url": "https://aiblogger.us.ci/category/best-of",
-   "status": 200,
-   "final_url": "https://aiblogger.us.ci/category/best-of",
-   "issues": [],
-   "title": "Best AI Tools by Category: Archive of Roundups | AI Pulse Daily",
-   "title_len": 63,
-   "description_len": 108,
-   "h1_count": 1,
-   "canonical": "https://aiblogger.us.ci/category/best-of",
-   "words": 1274,
-   "images": 24,
-   "images_without_alt": 0,
-   "robots": "index, follow",
-   "jsonld_types": [
-    "WebSite",
-    "BreadcrumbList",
-    "CollectionPage"
-   ]
-  },
-  {
-   "url": "https://aiblogger.us.ci/category/reviews",
-   "status": 200,
-   "final_url": "https://aiblogger.us.ci/category/reviews",
-   "issues": [
-    "title_over_70"
-   ],
-   "title": "AI Tool Reviews: Features, Pricing and Who Each Tool Fits | AI Pulse Daily",
-   "title_len": 74,
-   "description_len": 109,
-   "h1_count": 1,
-   "canonical": "https://aiblogger.us.ci/category/reviews",
-   "words": 1302,
-   "images": 24,
-   "images_without_alt": 0,
-   "robots": "index, follow",
-   "jsonld_types": [
-    "WebSite",
-    "BreadcrumbList",
-    "CollectionPage"
-   ]
-  },
-  {
-   "url": "https://aiblogger.us.ci/category/q-a",
-   "status": 200,
-   "final_url": "https://aiblogger.us.ci/category/q-a",
-   "issues": [
-    "title_over_70"
-   ],
-   "title": "AI Questions and Answers: Short Answers to Common Questions | AI Pulse Daily",
-   "title_len": 76,
-   "description_len": 97,
-   "h1_count": 1,
-   "canonical": "https://aiblogger.us.ci/category/q-a",
-   "words": 1270,
+   "words": 1277,
    "images": 24,
    "images_without_alt": 0,
    "robots": "index, follow",
@@ -746,12 +1109,32 @@
    "status": 200,
    "final_url": "https://aiblogger.us.ci/category/comparisons",
    "issues": [],
-   "title": "AI Tool Comparisons: Side-by-Side Features and Prices | AI Pulse Daily",
-   "title_len": 70,
+   "title": "AI Tool Comparisons: Features and Prices | AI Pulse Daily",
+   "title_len": 57,
    "description_len": 111,
    "h1_count": 1,
    "canonical": "https://aiblogger.us.ci/category/comparisons",
-   "words": 1339,
+   "words": 1338,
+   "images": 24,
+   "images_without_alt": 0,
+   "robots": "index, follow",
+   "jsonld_types": [
+    "WebSite",
+    "BreadcrumbList",
+    "CollectionPage"
+   ]
+  },
+  {
+   "url": "https://aiblogger.us.ci/category/reviews",
+   "status": 200,
+   "final_url": "https://aiblogger.us.ci/category/reviews",
+   "issues": [],
+   "title": "AI Tool Reviews: Features, Pricing, Fit | AI Pulse Daily",
+   "title_len": 56,
+   "description_len": 109,
+   "h1_count": 1,
+   "canonical": "https://aiblogger.us.ci/category/reviews",
+   "words": 1270,
    "images": 24,
    "images_without_alt": 0,
    "robots": "index, follow",
@@ -766,12 +1149,32 @@
    "status": 200,
    "final_url": "https://aiblogger.us.ci/category/guides",
    "issues": [],
-   "title": "AI Guides: Explainers on Tools, Models and Methods | AI Pulse Daily",
-   "title_len": 67,
+   "title": "AI Guides: Tools, Models and Methods | AI Pulse Daily",
+   "title_len": 53,
    "description_len": 95,
    "h1_count": 1,
    "canonical": "https://aiblogger.us.ci/category/guides",
-   "words": 1388,
+   "words": 1384,
+   "images": 24,
+   "images_without_alt": 0,
+   "robots": "index, follow",
+   "jsonld_types": [
+    "WebSite",
+    "BreadcrumbList",
+    "CollectionPage"
+   ]
+  },
+  {
+   "url": "https://aiblogger.us.ci/category/best-of",
+   "status": 200,
+   "final_url": "https://aiblogger.us.ci/category/best-of",
+   "issues": [],
+   "title": "Best AI Tools by Category: Roundups | AI Pulse Daily",
+   "title_len": 52,
+   "description_len": 108,
+   "h1_count": 1,
+   "canonical": "https://aiblogger.us.ci/category/best-of",
+   "words": 1333,
    "images": 24,
    "images_without_alt": 0,
    "robots": "index, follow",
@@ -785,15 +1188,13 @@
    "url": "https://aiblogger.us.ci/ar/best",
    "status": 200,
    "final_url": "https://aiblogger.us.ci/ar/best",
-   "issues": [
-    "title_over_70"
-   ],
-   "title": "أفضل أدوات الذكاء الاصطناعي 2026: الاختيار الأنسب لكل مهمة بأسعار موثّقة | AI Pulse Daily",
-   "title_len": 89,
+   "issues": [],
+   "title": "أفضل أدوات الذكاء الاصطناعي 2026 لكل مهمة | AI Pulse Daily",
+   "title_len": 58,
    "description_len": 111,
    "h1_count": 1,
    "canonical": "https://aiblogger.us.ci/ar/best",
-   "words": 771,
+   "words": 767,
    "images": 0,
    "images_without_alt": 0,
    "robots": "index, follow",
@@ -807,15 +1208,13 @@
    "url": "https://aiblogger.us.ci/ar",
    "status": 200,
    "final_url": "https://aiblogger.us.ci/ar",
-   "issues": [
-    "title_over_70"
-   ],
-   "title": "AI Pulse Daily: أخبار الذكاء الاصطناعي ومراجعات ومقارنات بأسعار موثّقة | AI Pulse Daily",
-   "title_len": 87,
+   "issues": [],
+   "title": "أخبار وأدوات الذكاء الاصطناعي بأسعار موثّقة | AI Pulse Daily",
+   "title_len": 60,
    "description_len": 111,
    "h1_count": 1,
    "canonical": "https://aiblogger.us.ci/ar",
-   "words": 415,
+   "words": 406,
    "images": 0,
    "images_without_alt": 0,
    "robots": "index, follow",
@@ -827,15 +1226,13 @@
    "url": "https://aiblogger.us.ci/es",
    "status": 200,
    "final_url": "https://aiblogger.us.ci/es",
-   "issues": [
-    "title_over_70"
-   ],
-   "title": "AI Pulse Daily: noticias de IA, reseñas y comparativas con precios verificados | AI Pulse Daily",
-   "title_len": 95,
+   "issues": [],
+   "title": "Noticias de IA, reseñas y precios verificados | AI Pulse Daily",
+   "title_len": 62,
    "description_len": 127,
    "h1_count": 1,
    "canonical": "https://aiblogger.us.ci/es",
-   "words": 430,
+   "words": 420,
    "images": 0,
    "images_without_alt": 0,
    "robots": "index, follow",
@@ -847,37 +1244,13 @@
    "url": "https://aiblogger.us.ci/es/best",
    "status": 200,
    "final_url": "https://aiblogger.us.ci/es/best",
-   "issues": [
-    "title_over_70"
-   ],
-   "title": "Mejores herramientas de IA 2026: la mejor opción por tarea, con precios verificados | AI Pulse Daily",
-   "title_len": 100,
+   "issues": [],
+   "title": "Mejores herramientas de IA 2026 por tarea | AI Pulse Daily",
+   "title_len": 58,
    "description_len": 153,
    "h1_count": 1,
    "canonical": "https://aiblogger.us.ci/es/best",
-   "words": 881,
-   "images": 0,
-   "images_without_alt": 0,
-   "robots": "index, follow",
-   "jsonld_types": [
-    "WebSite",
-    "FAQPage",
-    "BreadcrumbList"
-   ]
-  },
-  {
-   "url": "https://aiblogger.us.ci/fr/best",
-   "status": 200,
-   "final_url": "https://aiblogger.us.ci/fr/best",
-   "issues": [
-    "title_over_70"
-   ],
-   "title": "Meilleurs outils d'IA 2026 : le bon choix selon la tâche, prix vérifiés | AI Pulse Daily",
-   "title_len": 88,
-   "description_len": 143,
-   "h1_count": 1,
-   "canonical": "https://aiblogger.us.ci/fr/best",
-   "words": 944,
+   "words": 875,
    "images": 0,
    "images_without_alt": 0,
    "robots": "index, follow",
@@ -891,15 +1264,13 @@
    "url": "https://aiblogger.us.ci/fr",
    "status": 200,
    "final_url": "https://aiblogger.us.ci/fr",
-   "issues": [
-    "title_over_70"
-   ],
-   "title": "AI Pulse Daily : actualités IA, tests d'outils et comparatifs aux prix vérifiés | AI Pulse Daily",
-   "title_len": 96,
+   "issues": [],
+   "title": "Actualités IA, tests d'outils et prix vérifiés | AI Pulse Daily",
+   "title_len": 63,
    "description_len": 127,
    "h1_count": 1,
    "canonical": "https://aiblogger.us.ci/fr",
-   "words": 440,
+   "words": 429,
    "images": 0,
    "images_without_alt": 0,
    "robots": "index, follow",
@@ -908,38 +1279,16 @@
    ]
   },
   {
-   "url": "https://aiblogger.us.ci/pt",
+   "url": "https://aiblogger.us.ci/fr/best",
    "status": 200,
-   "final_url": "https://aiblogger.us.ci/pt",
-   "issues": [
-    "title_over_70"
-   ],
-   "title": "AI Pulse Daily: notícias de IA, análises e comparativos com preços verificados | AI Pulse Daily",
-   "title_len": 95,
-   "description_len": 128,
+   "final_url": "https://aiblogger.us.ci/fr/best",
+   "issues": [],
+   "title": "Meilleurs outils d'IA 2026 selon la tâche | AI Pulse Daily",
+   "title_len": 58,
+   "description_len": 143,
    "h1_count": 1,
-   "canonical": "https://aiblogger.us.ci/pt",
-   "words": 435,
-   "images": 0,
-   "images_without_alt": 0,
-   "robots": "index, follow",
-   "jsonld_types": [
-    "WebSite"
-   ]
-  },
-  {
-   "url": "https://aiblogger.us.ci/pt/best",
-   "status": 200,
-   "final_url": "https://aiblogger.us.ci/pt/best",
-   "issues": [
-    "title_over_70"
-   ],
-   "title": "Melhores ferramentas de IA 2026: a melhor escolha por tarefa, com preços verificados | AI Pulse Daily",
-   "title_len": 101,
-   "description_len": 140,
-   "h1_count": 1,
-   "canonical": "https://aiblogger.us.ci/pt/best",
-   "words": 894,
+   "canonical": "https://aiblogger.us.ci/fr/best",
+   "words": 938,
    "images": 0,
    "images_without_alt": 0,
    "robots": "index, follow",
@@ -947,6 +1296,44 @@
     "WebSite",
     "FAQPage",
     "BreadcrumbList"
+   ]
+  },
+  {
+   "url": "https://aiblogger.us.ci/pt/best",
+   "status": 200,
+   "final_url": "https://aiblogger.us.ci/pt/best",
+   "issues": [],
+   "title": "Melhores ferramentas de IA 2026 por tarefa | AI Pulse Daily",
+   "title_len": 59,
+   "description_len": 140,
+   "h1_count": 1,
+   "canonical": "https://aiblogger.us.ci/pt/best",
+   "words": 888,
+   "images": 0,
+   "images_without_alt": 0,
+   "robots": "index, follow",
+   "jsonld_types": [
+    "WebSite",
+    "FAQPage",
+    "BreadcrumbList"
+   ]
+  },
+  {
+   "url": "https://aiblogger.us.ci/pt",
+   "status": 200,
+   "final_url": "https://aiblogger.us.ci/pt",
+   "issues": [],
+   "title": "Notícias de IA, análises e preços verificados | AI Pulse Daily",
+   "title_len": 62,
+   "description_len": 128,
+   "h1_count": 1,
+   "canonical": "https://aiblogger.us.ci/pt",
+   "words": 425,
+   "images": 0,
+   "images_without_alt": 0,
+   "robots": "index, follow",
+   "jsonld_types": [
+    "WebSite"
    ]
   }
  ],
