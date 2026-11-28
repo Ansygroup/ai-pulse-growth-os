@@ -1,0 +1,74 @@
+[
+ {
+  "id": "AGENT-00",
+  "slug": "orchestrator",
+  "name": "Master Orchestrator",
+  "responsibilities": "Assign tasks, dedupe, hold locks, review outputs, executive reports",
+  "implementation": "core/taskengine.py",
+  "runtime": "Instinct main agent (live, persistent)"
+ },
+ {
+  "id": "AGENT-01",
+  "slug": "seo_intelligence",
+  "name": "SEO Intelligence",
+  "responsibilities": "Site audit, metadata, internal-link and keyword-map recommendations; GSC/Bing only when connected",
+  "implementation": "scripts/seo_audit.py",
+  "runtime": "module + scheduled task"
+ },
+ {
+  "id": "AGENT-02",
+  "slug": "ai_database",
+  "name": "AI Tools Database",
+  "responsibilities": "Tool records with official-source provenance, pricing monitor, dedupe",
+  "implementation": "scripts/tools_db.py",
+  "runtime": "module + scheduled task"
+ },
+ {
+  "id": "AGENT-03",
+  "slug": "competitor_intelligence",
+  "name": "Competitor Intelligence",
+  "responsibilities": "Discover competitors from real search results, classify, track changes, gaps",
+  "implementation": "DATABASE/competitors/",
+  "runtime": "module + scheduled task"
+ },
+ {
+  "id": "AGENT-04",
+  "slug": "aeo_geo",
+  "name": "AEO / GEO Intelligence",
+  "responsibilities": "Answer-structure audit, entity info, citation monitoring (only evidenced citations)",
+  "implementation": "scripts/seo_audit.py (schema part)",
+  "runtime": "module; citation monitor blocked on data source"
+ },
+ {
+  "id": "AGENT-05",
+  "slug": "content_research",
+  "name": "Content Research and Publishing",
+  "responsibilities": "Briefs, drafts, refresh; publish only after gates pass; no invented testing claims",
+  "implementation": "WORKFLOWS/content_pipeline.md",
+  "runtime": "existing ai-blog agent owns site writes"
+ },
+ {
+  "id": "AGENT-06",
+  "slug": "technical_engineering",
+  "name": "Technical Engineering",
+  "responsibilities": "Code, sitemap/robots, structured data, performance; reversible changes",
+  "implementation": "git + site repo",
+  "runtime": "existing ai-blog agent owns site files"
+ },
+ {
+  "id": "AGENT-07",
+  "slug": "growth_cro",
+  "name": "Growth and Conversion",
+  "responsibilities": "Landing-page and CTA analysis; needs GA4 for real data",
+  "implementation": "-",
+  "runtime": "blocked: no analytics access"
+ },
+ {
+  "id": "AGENT-08",
+  "slug": "quality_security",
+  "name": "Quality, Security, Compliance",
+  "responsibilities": "Tests, secret scan, veto on unsafe deploys",
+  "implementation": "tests/",
+  "runtime": "module (unittest)"
+ }
+]

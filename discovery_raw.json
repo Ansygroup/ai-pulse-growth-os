@@ -1,0 +1,487 @@
+{
+ "discovered_at": "2026-11-28T07:38:22.773250Z",
+ "method": "tools web_search, 5 queries x 10 results",
+ "classification": "pending (assigned by heuristics/review)",
+ "competitors": [
+  {
+   "domain": "theaitoolbible.com",
+   "urls": [
+    "https://theaitoolbible.com/"
+   ],
+   "titles": [
+    "The AI Tool Bible \u2014 comprehensive directory of AI tools"
+   ],
+   "queries_hit": 2
+  },
+  {
+   "domain": "opentools.ai",
+   "urls": [
+    "https://opentools.ai/"
+   ],
+   "titles": [
+    "OpenTools AI Tools Directory \u2014 2,500+ Tools & Models"
+   ],
+   "queries_hit": 2
+  },
+  {
+   "domain": "raunakpatil.com",
+   "urls": [
+    "https://raunakpatil.com/ai-tools/"
+   ],
+   "titles": [
+    "Best AI Tools on the Radar: 6,622 AI tools, ranked and updated weekly"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "aiwiki.io",
+   "urls": [
+    "https://aiwiki.io/"
+   ],
+   "titles": [
+    "AI Wiki \u2014 Community-curated AI tool directory"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "bestofai.io",
+   "urls": [
+    "https://bestofai.io/"
+   ],
+   "titles": [
+    "Best of AI \u2014 Handpicked AI Tools Directory"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "uniview.ai",
+   "urls": [
+    "https://uniview.ai/"
+   ],
+   "titles": [
+    "Best AI Tools Directory - Compare 3,000 AI Tools | UniView"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "aicenter.ai",
+   "urls": [
+    "https://aicenter.ai/tools"
+   ],
+   "titles": [
+    "AI Tools Directory \u2013 Find the Best AI Tools | AI Center"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "saasworthy.us",
+   "urls": [
+    "https://www.saasworthy.us/v/ai"
+   ],
+   "titles": [
+    "The Best AI Tools - Saasworthy"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "enlisted.directory",
+   "urls": [
+    "https://enlisted.directory/categories/ai-tools"
+   ],
+   "titles": [
+    "Best AI tools in 2026: 1,000 open-source & SaaS options \u00b7 Enlisted"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "himexa.co",
+   "urls": [
+    "https://himexa.co/directory"
+   ],
+   "titles": [
+    "AI Tools Index \u2014 500+ Tools Ranked by Popularity \u2014 HIMEXA"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "aitoolreport.org",
+   "urls": [
+    "https://aitoolreport.org/"
+   ],
+   "titles": [
+    "AI Tool Report: Every AI tool launch, with a verdict"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "techsifted.com",
+   "urls": [
+    "https://techsifted.com/"
+   ],
+   "titles": [
+    "TechSifted \u2014 AI Tool Reviews, Comparisons & Guides"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "ainewsandupdates.com",
+   "urls": [
+    "https://ainewsandupdates.com/"
+   ],
+   "titles": [
+    "AI Tool Reviews, Comparisons & News | AI News and Updates"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "aistackdigest.com",
+   "urls": [
+    "https://aistackdigest.com/"
+   ],
+   "titles": [
+    "AI Stack Digest | Latest AI Tools News Reviews Comparisons 2026"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "curatedai.net",
+   "urls": [
+    "https://www.curatedai.net/"
+   ],
+   "titles": [
+    "Curated AI Tools Directory & Daily Briefing"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "nowrap.ai",
+   "urls": [
+    "https://nowrap.ai/"
+   ],
+   "titles": [
+    "Independent AI tool reviews and AI news"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "evermx.com",
+   "urls": [
+    "https://evermx.com/"
+   ],
+   "titles": [
+    "Evermx - AI/LLM News & Analysis Platform"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "aisidaily.com",
+   "urls": [
+    "https://aisidaily.com/"
+   ],
+   "titles": [
+    "AI SI Daily \u2014 AI tools, open-source guides & daily AI news"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "aitooldaily.net",
+   "urls": [
+    "https://aitooldaily.net/"
+   ],
+   "titles": [
+    "AI Tools For Small Business & Freelancers \u2014 Reviews, Guides & Comparisons | AI Tools Daily"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "aitoolherald.com",
+   "urls": [
+    "https://aitoolherald.com/"
+   ],
+   "titles": [
+    "AI Tool Herald | Clear reporting on AI tools and models"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "aitoolgear.com",
+   "urls": [
+    "https://aitoolgear.com/"
+   ],
+   "titles": [
+    "AI ToolGear \u2014 Independent reviews and comparisons of AI tools"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "aitoolscoop.com",
+   "urls": [
+    "https://aitoolscoop.com/"
+   ],
+   "titles": [
+    "AI Tool Scoop \u2014 Compare AI Tool Pricing, Free Plans & Annual Savings 2026"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "browsing.ai",
+   "urls": [
+    "https://browsing.ai/"
+   ],
+   "titles": [
+    "Browsing.AI - Discover and Compare the Best AI Tools"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "bestaitoolslist.org",
+   "urls": [
+    "https://bestaitoolslist.org/compare/"
+   ],
+   "titles": [
+    "Compare AI Tools Side by Side: Pricing and Free Plans"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "thetoolregister.com",
+   "urls": [
+    "https://www.thetoolregister.com/"
+   ],
+   "titles": [
+    "Tool Register: What AI Tools Actually Cost"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "aitoolsexaminer.com",
+   "urls": [
+    "https://aitoolsexaminer.com/"
+   ],
+   "titles": [
+    "AI Tools Examiner: AI Tool Reviews & Pricing"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "aitoolpricing.com",
+   "urls": [
+    "https://aitoolpricing.com/compare"
+   ],
+   "titles": [
+    "Compare AI Tools - Side by Side Pricing Comparison | AI Pricing"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "toolist.ai",
+   "urls": [
+    "https://toolist.ai/"
+   ],
+   "titles": [
+    "toolist.ai: AI model and AI tool comparisons with real prices"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "toolversus.xyz",
+   "urls": [
+    "https://toolversus.xyz/"
+   ],
+   "titles": [
+    "Best AI & SaaS Tool Comparisons | In-Depth Honest Reviews | ToolVersus"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "aivario.com",
+   "urls": [
+    "https://aivario.com/"
+   ],
+   "titles": [
+    "AIVario: AI Tool Reviews with Verified Prices, 2026"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "reviewramble.com",
+   "urls": [
+    "https://www.reviewramble.com/best/ai-tools"
+   ],
+   "titles": [
+    "Best AI tools (2026): our pick for every job, priced"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "technologyadvice.com",
+   "urls": [
+    "https://technologyadvice.com/ai-productivity-tools/"
+   ],
+   "titles": [
+    "8 Best AI Productivity Tools of 2026"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "aiweekdaily.com",
+   "urls": [
+    "https://aiweekdaily.com/best-ai-tools"
+   ],
+   "titles": [
+    "Best AI tools ranked (updated 26 November 2026) | AI Week Daily"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "thebusinessdive.com",
+   "urls": [
+    "https://thebusinessdive.com/ai-tools"
+   ],
+   "titles": [
+    "16 Best AI Tools | 200+ Apps Tested by a Skeptic (2026)"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "techradar.com",
+   "urls": [
+    "https://www.techradar.com/best/best-ai-tools"
+   ],
+   "titles": [
+    "I tried 70+ best AI tools in 2026 | TechRadar"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "learn.g2.com",
+   "urls": [
+    "https://learn.g2.com/best-generative-ai-tools"
+   ],
+   "titles": [
+    "10 Best\u00a0Generative AI Tools I Use: Which One Leads Today?"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "chataitools.com",
+   "urls": [
+    "https://chataitools.com/"
+   ],
+   "titles": [
+    "Best AI Tools (2026) \u2014 Tested & Ranked \u00b7 Chat AI Tools"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "saas.pet",
+   "urls": [
+    "https://saas.pet/best/best-ai-tools-2026/"
+   ],
+   "titles": [
+    "Best AI Tools 2026: all 248 reviews, 4 honest criteria"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "samdespo.com",
+   "urls": [
+    "https://www.samdespo.com/categories"
+   ],
+   "titles": [
+    "Top AI Tools (2026): Most Popular by Category, Ranked Weekly"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "resources.rework.com",
+   "urls": [
+    "https://resources.rework.com/tools/ai-tools/best-ai-tools-2026"
+   ],
+   "titles": [
+    "\"Best AI Tools in 2026: The Top 25 Across Every Category\""
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "aitoolindex.org",
+   "urls": [
+    "https://aitoolindex.org/"
+   ],
+   "titles": [
+    "AI Tools Directory 2026: 5,240 AI Tools by Category & Price | AI Tool Index"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "wikificial.com",
+   "urls": [
+    "https://wikificial.com/"
+   ],
+   "titles": [
+    "Wikificial | Every AI"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "findailist.com",
+   "urls": [
+    "https://www.findailist.com/tools"
+   ],
+   "titles": [
+    "Browse All AI Tools | Find AI List"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "aiindigo.com",
+   "urls": [
+    "https://aiindigo.com/tools"
+   ],
+   "titles": [
+    "AI Tools Directory \u2014 Browse 12,515+ Curated AI Tools | AI Indigo"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "toolspedia.io",
+   "urls": [
+    "https://toolspedia.io/"
+   ],
+   "titles": [
+    "ToolsPedia | AI Tools, Apps & Software Directory"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "toolify.ai",
+   "urls": [
+    "https://www.toolify.ai/"
+   ],
+   "titles": [
+    "Best AI Tools Directory & AI Tools List - Toolify"
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "aiapphunters.com",
+   "urls": [
+    "https://aiapphunters.com/directory"
+   ],
+   "titles": [
+    "Every tool, checked."
+   ],
+   "queries_hit": 1
+  },
+  {
+   "domain": "agentindex.app",
+   "urls": [
+    "https://agentindex.app/en/tools/"
+   ],
+   "titles": [
+    "All Tools | AgentIndex"
+   ],
+   "queries_hit": 1
+  }
+ ]
+}

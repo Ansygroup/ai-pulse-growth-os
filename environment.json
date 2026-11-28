@@ -1,0 +1,19 @@
+{
+ "verified_at": "2026-11-28",
+ "method": "live checks from the Instinct task environment",
+ "capabilities": {
+  "web_search_and_fetch": "AVAILABLE",
+  "python3_stdlib_sqlite_git_node_curl": "AVAILABLE (workspace)",
+  "filesystem": "AVAILABLE (/downloads, temporary: re-create from git)",
+  "cloud_browser": "AVAILABLE but capped (5 leases, shared with other agents)",
+  "scheduling": "AVAILABLE via Instinct wake schedules (not an OS cron)",
+  "persistent_memory": "AVAILABLE (Instinct memory, maintained by indexer)",
+  "github_connector": "REQUIRES_CONFIGURATION: account Ansygroup connected but connector can only read/issue/PR; cannot create repos or push; gh CLI not authenticated",
+  "google_search_console": "UNAVAILABLE: not connected for aiblogger.us.ci",
+  "ga4": "UNAVAILABLE: not connected",
+  "bing_webmaster": "UNAVAILABLE: not connected",
+  "ai_citation_apis": "UNAVAILABLE: no verified data source",
+  "site_deploy": "UNKNOWN from this module: site files owned by the ai-blog agent",
+  "database": "AVAILABLE: SQLite (stdlib)"
+ }
+}

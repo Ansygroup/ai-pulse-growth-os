@@ -1,0 +1,836 @@
+[
+ {
+  "id": "chatgpt",
+  "name": "ChatGPT",
+  "company": "OpenAI",
+  "categories": [
+   "AI Writing",
+   "AI Research",
+   "AI Productivity"
+  ],
+  "official_url": "https://chatgpt.com/",
+  "official_page_title": "ChatGPT: Chat, Work, Create & Code with AI",
+  "official_description": "Use ChatGPT to answer questions, write, create images, complete work, and code—all in one place. Get started for free or download the app.",
+  "last_verified": "2026-11-28T07:37:38.723807+00:00",
+  "verification": {
+   "source": "https://chatgpt.com/",
+   "http_status": 200,
+   "final_url": "https://chatgpt.com/",
+   "method": "automated fetch of official page; title/description copied from it",
+   "status": "verified_reachable"
+  },
+  "pricing": {
+   "verified": false,
+   "plans": null,
+   "free_plan": null,
+   "pricing_url": "https://chatgpt.com/pricing",
+   "pricing_page_http_status": 200,
+   "note": "No price values stored until verified from the official pricing page."
+  },
+  "features": null,
+  "platforms": null,
+  "integrations": null,
+  "docs_url": null,
+  "editorial_rating": null,
+  "editorial_rating_note": "None: not hands-on evaluated.",
+  "category_assignment": "editorial (maintainer judgment), not from the vendor"
+ },
+ {
+  "id": "claude",
+  "name": "Claude",
+  "company": "Anthropic",
+  "categories": [
+   "AI Writing",
+   "AI Coding",
+   "AI Research"
+  ],
+  "official_url": "https://claude.ai/",
+  "official_page_title": "",
+  "official_description": "",
+  "last_verified": null,
+  "verification": {
+   "source": "https://claude.ai/",
+   "http_status": 403,
+   "final_url": "https://claude.ai/",
+   "method": "automated fetch of official page; title/description copied from it",
+   "status": "unverified_unreachable_or_blocked"
+  },
+  "pricing": {
+   "verified": false,
+   "plans": null,
+   "free_plan": null,
+   "pricing_url": "https://claude.com/pricing",
+   "pricing_page_http_status": 200,
+   "note": "No price values stored until verified from the official pricing page."
+  },
+  "features": null,
+  "platforms": null,
+  "integrations": null,
+  "docs_url": null,
+  "editorial_rating": null,
+  "editorial_rating_note": "None: not hands-on evaluated.",
+  "category_assignment": "editorial (maintainer judgment), not from the vendor"
+ },
+ {
+  "id": "gemini",
+  "name": "Gemini",
+  "company": "Google",
+  "categories": [
+   "AI Writing",
+   "AI Research"
+  ],
+  "official_url": "https://gemini.google.com/",
+  "official_page_title": "",
+  "official_description": "",
+  "last_verified": "2026-11-28T07:37:38.723807+00:00",
+  "verification": {
+   "source": "https://gemini.google.com/",
+   "http_status": 200,
+   "final_url": "https://gemini.google.com/",
+   "method": "automated fetch of official page; title/description copied from it",
+   "status": "verified_reachable"
+  },
+  "pricing": {
+   "verified": false,
+   "plans": null,
+   "free_plan": null,
+   "pricing_url": null,
+   "pricing_page_http_status": null,
+   "note": "No price values stored until verified from the official pricing page."
+  },
+  "features": null,
+  "platforms": null,
+  "integrations": null,
+  "docs_url": null,
+  "editorial_rating": null,
+  "editorial_rating_note": "None: not hands-on evaluated.",
+  "category_assignment": "editorial (maintainer judgment), not from the vendor"
+ },
+ {
+  "id": "perplexity",
+  "name": "Perplexity",
+  "company": "Perplexity AI",
+  "categories": [
+   "AI Research"
+  ],
+  "official_url": "https://www.perplexity.ai/",
+  "official_page_title": "",
+  "official_description": "",
+  "last_verified": null,
+  "verification": {
+   "source": "https://www.perplexity.ai/",
+   "http_status": 403,
+   "final_url": "https://www.perplexity.ai/",
+   "method": "automated fetch of official page; title/description copied from it",
+   "status": "unverified_unreachable_or_blocked"
+  },
+  "pricing": {
+   "verified": false,
+   "plans": null,
+   "free_plan": null,
+   "pricing_url": "https://www.perplexity.ai/pro",
+   "pricing_page_http_status": 403,
+   "note": "No price values stored until verified from the official pricing page."
+  },
+  "features": null,
+  "platforms": null,
+  "integrations": null,
+  "docs_url": null,
+  "editorial_rating": null,
+  "editorial_rating_note": "None: not hands-on evaluated.",
+  "category_assignment": "editorial (maintainer judgment), not from the vendor"
+ },
+ {
+  "id": "midjourney",
+  "name": "Midjourney",
+  "company": "Midjourney",
+  "categories": [
+   "AI Image Generation",
+   "AI Design"
+  ],
+  "official_url": "https://www.midjourney.com/",
+  "official_page_title": "",
+  "official_description": "",
+  "last_verified": null,
+  "verification": {
+   "source": "https://www.midjourney.com/",
+   "http_status": 403,
+   "final_url": "https://www.midjourney.com/",
+   "method": "automated fetch of official page; title/description copied from it",
+   "status": "unverified_unreachable_or_blocked"
+  },
+  "pricing": {
+   "verified": false,
+   "plans": null,
+   "free_plan": null,
+   "pricing_url": null,
+   "pricing_page_http_status": null,
+   "note": "No price values stored until verified from the official pricing page."
+  },
+  "features": null,
+  "platforms": null,
+  "integrations": null,
+  "docs_url": null,
+  "editorial_rating": null,
+  "editorial_rating_note": "None: not hands-on evaluated.",
+  "category_assignment": "editorial (maintainer judgment), not from the vendor"
+ },
+ {
+  "id": "cursor",
+  "name": "Cursor",
+  "company": "Anysphere",
+  "categories": [
+   "AI Coding"
+  ],
+  "official_url": "https://cursor.com/",
+  "official_page_title": "AI Coding Agent for Building Ambitious Software | Cursor",
+  "official_description": "Built to make you extraordinarily productive, agents turn ideas into code. Accelerate development by handing off tasks to Cursor.",
+  "last_verified": "2026-11-28T07:37:38.723807+00:00",
+  "verification": {
+   "source": "https://cursor.com/",
+   "http_status": 200,
+   "final_url": "https://cursor.com/",
+   "method": "automated fetch of official page; title/description copied from it",
+   "status": "verified_reachable"
+  },
+  "pricing": {
+   "verified": false,
+   "plans": null,
+   "free_plan": null,
+   "pricing_url": "https://cursor.com/pricing",
+   "pricing_page_http_status": 200,
+   "note": "No price values stored until verified from the official pricing page."
+  },
+  "features": null,
+  "platforms": null,
+  "integrations": null,
+  "docs_url": null,
+  "editorial_rating": null,
+  "editorial_rating_note": "None: not hands-on evaluated.",
+  "category_assignment": "editorial (maintainer judgment), not from the vendor"
+ },
+ {
+  "id": "github-copilot",
+  "name": "GitHub Copilot",
+  "company": "GitHub",
+  "categories": [
+   "AI Coding"
+  ],
+  "official_url": "https://github.com/features/copilot",
+  "official_page_title": "GitHub Copilot · Your AI coding agent · GitHub · GitHub",
+  "official_description": "GitHub Copilot works every step of the way, from an open issue to reviewing and merging a pull request. Use it in your editor, the terminal, on your desktop, and on GitHub.",
+  "last_verified": "2026-11-28T07:37:38.723807+00:00",
+  "verification": {
+   "source": "https://github.com/features/copilot",
+   "http_status": 200,
+   "final_url": "https://github.com/features/copilot",
+   "method": "automated fetch of official page; title/description copied from it",
+   "status": "verified_reachable"
+  },
+  "pricing": {
+   "verified": false,
+   "plans": null,
+   "free_plan": null,
+   "pricing_url": "https://github.com/features/copilot/plans",
+   "pricing_page_http_status": 200,
+   "note": "No price values stored until verified from the official pricing page."
+  },
+  "features": null,
+  "platforms": null,
+  "integrations": null,
+  "docs_url": null,
+  "editorial_rating": null,
+  "editorial_rating_note": "None: not hands-on evaluated.",
+  "category_assignment": "editorial (maintainer judgment), not from the vendor"
+ },
+ {
+  "id": "elevenlabs",
+  "name": "ElevenLabs",
+  "company": "ElevenLabs",
+  "categories": [
+   "AI Audio"
+  ],
+  "official_url": "https://elevenlabs.io/",
+  "official_page_title": "Free AI Voice Generator & Voice Agents Platform | ElevenLabs",
+  "official_description": "Create lifelike speech with our AI voice generator and voice agents platform. Access 17,500+ voices in 90+ languages with secure APIs and SDKs.",
+  "last_verified": "2026-11-28T07:37:38.723807+00:00",
+  "verification": {
+   "source": "https://elevenlabs.io/",
+   "http_status": 200,
+   "final_url": "https://elevenlabs.io/",
+   "method": "automated fetch of official page; title/description copied from it",
+   "status": "verified_reachable"
+  },
+  "pricing": {
+   "verified": false,
+   "plans": null,
+   "free_plan": null,
+   "pricing_url": "https://elevenlabs.io/pricing",
+   "pricing_page_http_status": 200,
+   "note": "No price values stored until verified from the official pricing page."
+  },
+  "features": null,
+  "platforms": null,
+  "integrations": null,
+  "docs_url": null,
+  "editorial_rating": null,
+  "editorial_rating_note": "None: not hands-on evaluated.",
+  "category_assignment": "editorial (maintainer judgment), not from the vendor"
+ },
+ {
+  "id": "runway",
+  "name": "Runway",
+  "company": "Runway AI",
+  "categories": [
+   "AI Video",
+   "AI Design"
+  ],
+  "official_url": "https://runwayml.com/",
+  "official_page_title": "",
+  "official_description": "",
+  "last_verified": null,
+  "verification": {
+   "source": "https://runwayml.com/",
+   "http_status": 308,
+   "final_url": "https://runwayml.com/",
+   "method": "automated fetch of official page; title/description copied from it",
+   "status": "unverified_unreachable_or_blocked"
+  },
+  "pricing": {
+   "verified": false,
+   "plans": null,
+   "free_plan": null,
+   "pricing_url": "https://runwayml.com/pricing",
+   "pricing_page_http_status": 308,
+   "note": "No price values stored until verified from the official pricing page."
+  },
+  "features": null,
+  "platforms": null,
+  "integrations": null,
+  "docs_url": null,
+  "editorial_rating": null,
+  "editorial_rating_note": "None: not hands-on evaluated.",
+  "category_assignment": "editorial (maintainer judgment), not from the vendor"
+ },
+ {
+  "id": "suno",
+  "name": "Suno",
+  "company": "Suno",
+  "categories": [
+   "AI Audio"
+  ],
+  "official_url": "https://suno.com/",
+  "official_page_title": "Suno | AI Music Generator",
+  "official_description": "Create stunning original music for free in seconds using our AI generator. Make your own masterpieces, share with friends, and discover music from artists worldwide.",
+  "last_verified": "2026-11-28T07:37:38.723807+00:00",
+  "verification": {
+   "source": "https://suno.com/",
+   "http_status": 200,
+   "final_url": "https://suno.com/",
+   "method": "automated fetch of official page; title/description copied from it",
+   "status": "verified_reachable"
+  },
+  "pricing": {
+   "verified": false,
+   "plans": null,
+   "free_plan": null,
+   "pricing_url": null,
+   "pricing_page_http_status": null,
+   "note": "No price values stored until verified from the official pricing page."
+  },
+  "features": null,
+  "platforms": null,
+  "integrations": null,
+  "docs_url": null,
+  "editorial_rating": null,
+  "editorial_rating_note": "None: not hands-on evaluated.",
+  "category_assignment": "editorial (maintainer judgment), not from the vendor"
+ },
+ {
+  "id": "notion-ai",
+  "name": "Notion AI",
+  "company": "Notion Labs",
+  "categories": [
+   "AI Productivity",
+   "AI Writing"
+  ],
+  "official_url": "https://www.notion.com/product/ai",
+  "official_page_title": "Meet your AI team | Notion",
+  "official_description": "One tool that does it all. Search, generate, analyze, and chat—right inside Notion.",
+  "last_verified": "2026-11-28T07:37:38.723807+00:00",
+  "verification": {
+   "source": "https://www.notion.com/product/ai",
+   "http_status": 200,
+   "final_url": "https://www.notion.com/product/ai",
+   "method": "automated fetch of official page; title/description copied from it",
+   "status": "verified_reachable"
+  },
+  "pricing": {
+   "verified": false,
+   "plans": null,
+   "free_plan": null,
+   "pricing_url": "https://www.notion.com/pricing",
+   "pricing_page_http_status": 200,
+   "note": "No price values stored until verified from the official pricing page."
+  },
+  "features": null,
+  "platforms": null,
+  "integrations": null,
+  "docs_url": null,
+  "editorial_rating": null,
+  "editorial_rating_note": "None: not hands-on evaluated.",
+  "category_assignment": "editorial (maintainer judgment), not from the vendor"
+ },
+ {
+  "id": "canva",
+  "name": "Canva (Magic Studio)",
+  "company": "Canva",
+  "categories": [
+   "AI Design",
+   "AI Marketing"
+  ],
+  "official_url": "https://www.canva.com/",
+  "official_page_title": "",
+  "official_description": "",
+  "last_verified": null,
+  "verification": {
+   "source": "https://www.canva.com/",
+   "http_status": 403,
+   "final_url": "https://www.canva.com/",
+   "method": "automated fetch of official page; title/description copied from it",
+   "status": "unverified_unreachable_or_blocked"
+  },
+  "pricing": {
+   "verified": false,
+   "plans": null,
+   "free_plan": null,
+   "pricing_url": "https://www.canva.com/pricing/",
+   "pricing_page_http_status": 403,
+   "note": "No price values stored until verified from the official pricing page."
+  },
+  "features": null,
+  "platforms": null,
+  "integrations": null,
+  "docs_url": null,
+  "editorial_rating": null,
+  "editorial_rating_note": "None: not hands-on evaluated.",
+  "category_assignment": "editorial (maintainer judgment), not from the vendor"
+ },
+ {
+  "id": "zapier",
+  "name": "Zapier",
+  "company": "Zapier",
+  "categories": [
+   "AI Automation",
+   "AI Agents"
+  ],
+  "official_url": "https://zapier.com/",
+  "official_page_title": "Zapier: Automate AI Workflows, Agents, and Apps",
+  "official_description": "Build and scale AI workflows and agents across 10,000+ apps with Zapier—the most connected AI orchestration platform. Trusted by 3 million+ businesses.",
+  "last_verified": "2026-11-28T07:37:38.723807+00:00",
+  "verification": {
+   "source": "https://zapier.com/",
+   "http_status": 200,
+   "final_url": "https://zapier.com/",
+   "method": "automated fetch of official page; title/description copied from it",
+   "status": "verified_reachable"
+  },
+  "pricing": {
+   "verified": false,
+   "plans": null,
+   "free_plan": null,
+   "pricing_url": "https://zapier.com/pricing",
+   "pricing_page_http_status": 200,
+   "note": "No price values stored until verified from the official pricing page."
+  },
+  "features": null,
+  "platforms": null,
+  "integrations": null,
+  "docs_url": null,
+  "editorial_rating": null,
+  "editorial_rating_note": "None: not hands-on evaluated.",
+  "category_assignment": "editorial (maintainer judgment), not from the vendor"
+ },
+ {
+  "id": "n8n",
+  "name": "n8n",
+  "company": "n8n GmbH",
+  "categories": [
+   "AI Automation",
+   "AI Agents"
+  ],
+  "official_url": "https://n8n.io/",
+  "official_page_title": "AI Workflow Automation Platform - n8n",
+  "official_description": "n8n is a workflow automation platform that uniquely combines AI capabilities with business process automation, giving technical teams the flexibility of code with the speed of no-code.",
+  "last_verified": "2026-11-28T07:37:38.723807+00:00",
+  "verification": {
+   "source": "https://n8n.io/",
+   "http_status": 200,
+   "final_url": "https://n8n.io/",
+   "method": "automated fetch of official page; title/description copied from it",
+   "status": "verified_reachable"
+  },
+  "pricing": {
+   "verified": false,
+   "plans": null,
+   "free_plan": null,
+   "pricing_url": "https://n8n.io/pricing/",
+   "pricing_page_http_status": 200,
+   "note": "No price values stored until verified from the official pricing page."
+  },
+  "features": null,
+  "platforms": null,
+  "integrations": null,
+  "docs_url": null,
+  "editorial_rating": null,
+  "editorial_rating_note": "None: not hands-on evaluated.",
+  "category_assignment": "editorial (maintainer judgment), not from the vendor"
+ },
+ {
+  "id": "jasper",
+  "name": "Jasper",
+  "company": "Jasper AI",
+  "categories": [
+   "AI Marketing",
+   "AI Writing"
+  ],
+  "official_url": "https://www.jasper.ai/",
+  "official_page_title": "Put AI agents to work for marketing | Jasper",
+  "official_description": "Orchestrate intelligent agents to run end-to-end marketing workflows delivering speed, control, and measurable impact.",
+  "last_verified": "2026-11-28T07:37:38.723807+00:00",
+  "verification": {
+   "source": "https://www.jasper.ai/",
+   "http_status": 200,
+   "final_url": "https://www.jasper.ai/",
+   "method": "automated fetch of official page; title/description copied from it",
+   "status": "verified_reachable"
+  },
+  "pricing": {
+   "verified": false,
+   "plans": null,
+   "free_plan": null,
+   "pricing_url": "https://www.jasper.ai/pricing",
+   "pricing_page_http_status": 200,
+   "note": "No price values stored until verified from the official pricing page."
+  },
+  "features": null,
+  "platforms": null,
+  "integrations": null,
+  "docs_url": null,
+  "editorial_rating": null,
+  "editorial_rating_note": "None: not hands-on evaluated.",
+  "category_assignment": "editorial (maintainer judgment), not from the vendor"
+ },
+ {
+  "id": "grammarly",
+  "name": "Grammarly",
+  "company": "Grammarly",
+  "categories": [
+   "AI Writing",
+   "AI Productivity"
+  ],
+  "official_url": "https://www.grammarly.com/",
+  "official_page_title": "Grammarly: Free AI Writing AssistanceGrammarly HomeGrammarly HomeGrammarly Home",
+  "official_description": "Grammarly makes AI writing convenient. Work smarter with personalized AI guidance and text generation on any app or website.",
+  "last_verified": "2026-11-28T07:37:38.723807+00:00",
+  "verification": {
+   "source": "https://www.grammarly.com/",
+   "http_status": 200,
+   "final_url": "https://www.grammarly.com/",
+   "method": "automated fetch of official page; title/description copied from it",
+   "status": "verified_reachable"
+  },
+  "pricing": {
+   "verified": false,
+   "plans": null,
+   "free_plan": null,
+   "pricing_url": "https://www.grammarly.com/plans",
+   "pricing_page_http_status": 200,
+   "note": "No price values stored until verified from the official pricing page."
+  },
+  "features": null,
+  "platforms": null,
+  "integrations": null,
+  "docs_url": null,
+  "editorial_rating": null,
+  "editorial_rating_note": "None: not hands-on evaluated.",
+  "category_assignment": "editorial (maintainer judgment), not from the vendor"
+ },
+ {
+  "id": "notebooklm",
+  "name": "NotebookLM",
+  "company": "Google",
+  "categories": [
+   "AI Research",
+   "AI Education"
+  ],
+  "official_url": "https://notebooklm.google/",
+  "official_page_title": "Gemini Notebook | AI Research Tool & Thinking Partner",
+  "official_description": "Meet Gemini Notebook, the AI research tool and thinking partner that can analyze your sources, turn complexity into clarity and transform your content.",
+  "last_verified": "2026-11-28T07:37:38.723807+00:00",
+  "verification": {
+   "source": "https://notebooklm.google/",
+   "http_status": 200,
+   "final_url": "https://notebook.google/",
+   "method": "automated fetch of official page; title/description copied from it",
+   "status": "verified_reachable"
+  },
+  "pricing": {
+   "verified": false,
+   "plans": null,
+   "free_plan": null,
+   "pricing_url": null,
+   "pricing_page_http_status": null,
+   "note": "No price values stored until verified from the official pricing page."
+  },
+  "features": null,
+  "platforms": null,
+  "integrations": null,
+  "docs_url": null,
+  "editorial_rating": null,
+  "editorial_rating_note": "None: not hands-on evaluated.",
+  "category_assignment": "editorial (maintainer judgment), not from the vendor"
+ },
+ {
+  "id": "replit",
+  "name": "Replit",
+  "company": "Replit",
+  "categories": [
+   "AI Coding",
+   "AI Agents"
+  ],
+  "official_url": "https://replit.com/",
+  "official_page_title": "Transform your business and become a Self-Driving Company | Replit",
+  "official_description": "Replit is the AI platform for transforming how businesses work, with people setting direction and agents executing the work.",
+  "last_verified": "2026-11-28T07:37:38.723807+00:00",
+  "verification": {
+   "source": "https://replit.com/",
+   "http_status": 200,
+   "final_url": "https://replit.com/",
+   "method": "automated fetch of official page; title/description copied from it",
+   "status": "verified_reachable"
+  },
+  "pricing": {
+   "verified": false,
+   "plans": null,
+   "free_plan": null,
+   "pricing_url": "https://replit.com/pricing",
+   "pricing_page_http_status": 200,
+   "note": "No price values stored until verified from the official pricing page."
+  },
+  "features": null,
+  "platforms": null,
+  "integrations": null,
+  "docs_url": null,
+  "editorial_rating": null,
+  "editorial_rating_note": "None: not hands-on evaluated.",
+  "category_assignment": "editorial (maintainer judgment), not from the vendor"
+ },
+ {
+  "id": "leonardo-ai",
+  "name": "Leonardo.Ai",
+  "company": "Leonardo.Ai",
+  "categories": [
+   "AI Image Generation",
+   "AI Design"
+  ],
+  "official_url": "https://leonardo.ai/",
+  "official_page_title": "",
+  "official_description": "",
+  "last_verified": null,
+  "verification": {
+   "source": "https://leonardo.ai/",
+   "http_status": 403,
+   "final_url": "https://leonardo.ai/",
+   "method": "automated fetch of official page; title/description copied from it",
+   "status": "unverified_unreachable_or_blocked"
+  },
+  "pricing": {
+   "verified": false,
+   "plans": null,
+   "free_plan": null,
+   "pricing_url": null,
+   "pricing_page_http_status": null,
+   "note": "No price values stored until verified from the official pricing page."
+  },
+  "features": null,
+  "platforms": null,
+  "integrations": null,
+  "docs_url": null,
+  "editorial_rating": null,
+  "editorial_rating_note": "None: not hands-on evaluated.",
+  "category_assignment": "editorial (maintainer judgment), not from the vendor"
+ },
+ {
+  "id": "descript",
+  "name": "Descript",
+  "company": "Descript",
+  "categories": [
+   "AI Video",
+   "AI Audio"
+  ],
+  "official_url": "https://www.descript.com/",
+  "official_page_title": "Descript: AI Video & Audio Text-based Editor — Try Free",
+  "official_description": "Descript is the AI video and audio editor that makes editing as easy as editing text. Record, transcribe, edit, and publish in one tool. Try it free.",
+  "last_verified": "2026-11-28T07:37:38.723807+00:00",
+  "verification": {
+   "source": "https://www.descript.com/",
+   "http_status": 200,
+   "final_url": "https://www.descript.com/",
+   "method": "automated fetch of official page; title/description copied from it",
+   "status": "verified_reachable"
+  },
+  "pricing": {
+   "verified": false,
+   "plans": null,
+   "free_plan": null,
+   "pricing_url": "https://www.descript.com/pricing",
+   "pricing_page_http_status": 200,
+   "note": "No price values stored until verified from the official pricing page."
+  },
+  "features": null,
+  "platforms": null,
+  "integrations": null,
+  "docs_url": null,
+  "editorial_rating": null,
+  "editorial_rating_note": "None: not hands-on evaluated.",
+  "category_assignment": "editorial (maintainer judgment), not from the vendor"
+ },
+ {
+  "id": "stability-ai",
+  "name": "Stability AI",
+  "company": "Stability AI",
+  "categories": [
+   "AI Image Generation"
+  ],
+  "official_url": "https://stability.ai/",
+  "official_page_title": "Stability AI",
+  "official_description": "Stability AI is the enterprise-ready creative partner for teams and creators, delivering professional-grade generative AI tools and solutions for content production at scale.",
+  "last_verified": "2026-11-28T07:37:38.723807+00:00",
+  "verification": {
+   "source": "https://stability.ai/",
+   "http_status": 200,
+   "final_url": "https://stability.ai/",
+   "method": "automated fetch of official page; title/description copied from it",
+   "status": "verified_reachable"
+  },
+  "pricing": {
+   "verified": false,
+   "plans": null,
+   "free_plan": null,
+   "pricing_url": null,
+   "pricing_page_http_status": null,
+   "note": "No price values stored until verified from the official pricing page."
+  },
+  "features": null,
+  "platforms": null,
+  "integrations": null,
+  "docs_url": null,
+  "editorial_rating": null,
+  "editorial_rating_note": "None: not hands-on evaluated.",
+  "category_assignment": "editorial (maintainer judgment), not from the vendor"
+ },
+ {
+  "id": "julius-ai",
+  "name": "Julius AI",
+  "company": "Julius AI",
+  "categories": [
+   "AI Data Analysis"
+  ],
+  "official_url": "https://julius.ai/",
+  "official_page_title": "AI Tools for Excel, Presentations, Websites & More | Julius AI",
+  "official_description": "Research complex topics, analyze data, and create presentations, dashboards, websites, images, and video in one AI workspace.",
+  "last_verified": "2026-11-28T07:37:38.723807+00:00",
+  "verification": {
+   "source": "https://julius.ai/",
+   "http_status": 200,
+   "final_url": "https://julius.ai/",
+   "method": "automated fetch of official page; title/description copied from it",
+   "status": "verified_reachable"
+  },
+  "pricing": {
+   "verified": false,
+   "plans": null,
+   "free_plan": null,
+   "pricing_url": "https://julius.ai/pricing",
+   "pricing_page_http_status": 200,
+   "note": "No price values stored until verified from the official pricing page."
+  },
+  "features": null,
+  "platforms": null,
+  "integrations": null,
+  "docs_url": null,
+  "editorial_rating": null,
+  "editorial_rating_note": "None: not hands-on evaluated.",
+  "category_assignment": "editorial (maintainer judgment), not from the vendor"
+ },
+ {
+  "id": "khanmigo",
+  "name": "Khanmigo",
+  "company": "Khan Academy",
+  "categories": [
+   "AI Education"
+  ],
+  "official_url": "https://www.khanmigo.ai/",
+  "official_page_title": "Meet Khanmigo: Khan Academy's AI-powered teaching assistant & tutor",
+  "official_description": "Khanmigo, built by nonprofit Khan Academy, is a top-rated AI for education. Save time on prep, tackle homework challenges, and get personalized tutoring.",
+  "last_verified": "2026-11-28T07:37:38.723807+00:00",
+  "verification": {
+   "source": "https://www.khanmigo.ai/",
+   "http_status": 200,
+   "final_url": "https://www.khanmigo.ai/",
+   "method": "automated fetch of official page; title/description copied from it",
+   "status": "verified_reachable"
+  },
+  "pricing": {
+   "verified": false,
+   "plans": null,
+   "free_plan": null,
+   "pricing_url": null,
+   "pricing_page_http_status": null,
+   "note": "No price values stored until verified from the official pricing page."
+  },
+  "features": null,
+  "platforms": null,
+  "integrations": null,
+  "docs_url": null,
+  "editorial_rating": null,
+  "editorial_rating_note": "None: not hands-on evaluated.",
+  "category_assignment": "editorial (maintainer judgment), not from the vendor"
+ },
+ {
+  "id": "hubspot-ai",
+  "name": "HubSpot Breeze AI",
+  "company": "HubSpot",
+  "categories": [
+   "AI Business",
+   "AI Marketing"
+  ],
+  "official_url": "https://www.hubspot.com/artificial-intelligence",
+  "official_page_title": "Run, Build, and Manage Your AI Agents | Agent HubLogo - Full (Color)",
+  "official_description": "HubSpot's Agent Hub is the home for every AI agent your business runs — across marketing, sales, and customer service, built on your CRM data.",
+  "last_verified": "2026-11-28T07:37:38.723807+00:00",
+  "verification": {
+   "source": "https://www.hubspot.com/artificial-intelligence",
+   "http_status": 200,
+   "final_url": "https://www.hubspot.com/products/artificial-intelligence",
+   "method": "automated fetch of official page; title/description copied from it",
+   "status": "verified_reachable"
+  },
+  "pricing": {
+   "verified": false,
+   "plans": null,
+   "free_plan": null,
+   "pricing_url": null,
+   "pricing_page_http_status": null,
+   "note": "No price values stored until verified from the official pricing page."
+  },
+  "features": null,
+  "platforms": null,
+  "integrations": null,
+  "docs_url": null,
+  "editorial_rating": null,
+  "editorial_rating_note": "None: not hands-on evaluated.",
+  "category_assignment": "editorial (maintainer judgment), not from the vendor"
+ }
+]

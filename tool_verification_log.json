@@ -1,0 +1,218 @@
+[
+ {
+  "id": "chatgpt",
+  "at": "2026-11-28T07:37:38.723807+00:00",
+  "source": "https://chatgpt.com/",
+  "http_status": 200,
+  "final_url": "https://chatgpt.com/",
+  "method": "automated fetch of official page; title/description copied from it",
+  "status": "verified_reachable"
+ },
+ {
+  "id": "claude",
+  "at": "2026-11-28T07:37:38.723807+00:00",
+  "source": "https://claude.ai/",
+  "http_status": 403,
+  "final_url": "https://claude.ai/",
+  "method": "automated fetch of official page; title/description copied from it",
+  "status": "unverified_unreachable_or_blocked"
+ },
+ {
+  "id": "gemini",
+  "at": "2026-11-28T07:37:38.723807+00:00",
+  "source": "https://gemini.google.com/",
+  "http_status": 200,
+  "final_url": "https://gemini.google.com/",
+  "method": "automated fetch of official page; title/description copied from it",
+  "status": "verified_reachable"
+ },
+ {
+  "id": "perplexity",
+  "at": "2026-11-28T07:37:38.723807+00:00",
+  "source": "https://www.perplexity.ai/",
+  "http_status": 403,
+  "final_url": "https://www.perplexity.ai/",
+  "method": "automated fetch of official page; title/description copied from it",
+  "status": "unverified_unreachable_or_blocked"
+ },
+ {
+  "id": "midjourney",
+  "at": "2026-11-28T07:37:38.723807+00:00",
+  "source": "https://www.midjourney.com/",
+  "http_status": 403,
+  "final_url": "https://www.midjourney.com/",
+  "method": "automated fetch of official page; title/description copied from it",
+  "status": "unverified_unreachable_or_blocked"
+ },
+ {
+  "id": "cursor",
+  "at": "2026-11-28T07:37:38.723807+00:00",
+  "source": "https://cursor.com/",
+  "http_status": 200,
+  "final_url": "https://cursor.com/",
+  "method": "automated fetch of official page; title/description copied from it",
+  "status": "verified_reachable"
+ },
+ {
+  "id": "github-copilot",
+  "at": "2026-11-28T07:37:38.723807+00:00",
+  "source": "https://github.com/features/copilot",
+  "http_status": 200,
+  "final_url": "https://github.com/features/copilot",
+  "method": "automated fetch of official page; title/description copied from it",
+  "status": "verified_reachable"
+ },
+ {
+  "id": "elevenlabs",
+  "at": "2026-11-28T07:37:38.723807+00:00",
+  "source": "https://elevenlabs.io/",
+  "http_status": 200,
+  "final_url": "https://elevenlabs.io/",
+  "method": "automated fetch of official page; title/description copied from it",
+  "status": "verified_reachable"
+ },
+ {
+  "id": "runway",
+  "at": "2026-11-28T07:37:38.723807+00:00",
+  "source": "https://runwayml.com/",
+  "http_status": 308,
+  "final_url": "https://runwayml.com/",
+  "method": "automated fetch of official page; title/description copied from it",
+  "status": "unverified_unreachable_or_blocked"
+ },
+ {
+  "id": "suno",
+  "at": "2026-11-28T07:37:38.723807+00:00",
+  "source": "https://suno.com/",
+  "http_status": 200,
+  "final_url": "https://suno.com/",
+  "method": "automated fetch of official page; title/description copied from it",
+  "status": "verified_reachable"
+ },
+ {
+  "id": "notion-ai",
+  "at": "2026-11-28T07:37:38.723807+00:00",
+  "source": "https://www.notion.com/product/ai",
+  "http_status": 200,
+  "final_url": "https://www.notion.com/product/ai",
+  "method": "automated fetch of official page; title/description copied from it",
+  "status": "verified_reachable"
+ },
+ {
+  "id": "canva",
+  "at": "2026-11-28T07:37:38.723807+00:00",
+  "source": "https://www.canva.com/",
+  "http_status": 403,
+  "final_url": "https://www.canva.com/",
+  "method": "automated fetch of official page; title/description copied from it",
+  "status": "unverified_unreachable_or_blocked"
+ },
+ {
+  "id": "zapier",
+  "at": "2026-11-28T07:37:38.723807+00:00",
+  "source": "https://zapier.com/",
+  "http_status": 200,
+  "final_url": "https://zapier.com/",
+  "method": "automated fetch of official page; title/description copied from it",
+  "status": "verified_reachable"
+ },
+ {
+  "id": "n8n",
+  "at": "2026-11-28T07:37:38.723807+00:00",
+  "source": "https://n8n.io/",
+  "http_status": 200,
+  "final_url": "https://n8n.io/",
+  "method": "automated fetch of official page; title/description copied from it",
+  "status": "verified_reachable"
+ },
+ {
+  "id": "jasper",
+  "at": "2026-11-28T07:37:38.723807+00:00",
+  "source": "https://www.jasper.ai/",
+  "http_status": 200,
+  "final_url": "https://www.jasper.ai/",
+  "method": "automated fetch of official page; title/description copied from it",
+  "status": "verified_reachable"
+ },
+ {
+  "id": "grammarly",
+  "at": "2026-11-28T07:37:38.723807+00:00",
+  "source": "https://www.grammarly.com/",
+  "http_status": 200,
+  "final_url": "https://www.grammarly.com/",
+  "method": "automated fetch of official page; title/description copied from it",
+  "status": "verified_reachable"
+ },
+ {
+  "id": "notebooklm",
+  "at": "2026-11-28T07:37:38.723807+00:00",
+  "source": "https://notebooklm.google/",
+  "http_status": 200,
+  "final_url": "https://notebook.google/",
+  "method": "automated fetch of official page; title/description copied from it",
+  "status": "verified_reachable"
+ },
+ {
+  "id": "replit",
+  "at": "2026-11-28T07:37:38.723807+00:00",
+  "source": "https://replit.com/",
+  "http_status": 200,
+  "final_url": "https://replit.com/",
+  "method": "automated fetch of official page; title/description copied from it",
+  "status": "verified_reachable"
+ },
+ {
+  "id": "leonardo-ai",
+  "at": "2026-11-28T07:37:38.723807+00:00",
+  "source": "https://leonardo.ai/",
+  "http_status": 403,
+  "final_url": "https://leonardo.ai/",
+  "method": "automated fetch of official page; title/description copied from it",
+  "status": "unverified_unreachable_or_blocked"
+ },
+ {
+  "id": "descript",
+  "at": "2026-11-28T07:37:38.723807+00:00",
+  "source": "https://www.descript.com/",
+  "http_status": 200,
+  "final_url": "https://www.descript.com/",
+  "method": "automated fetch of official page; title/description copied from it",
+  "status": "verified_reachable"
+ },
+ {
+  "id": "stability-ai",
+  "at": "2026-11-28T07:37:38.723807+00:00",
+  "source": "https://stability.ai/",
+  "http_status": 200,
+  "final_url": "https://stability.ai/",
+  "method": "automated fetch of official page; title/description copied from it",
+  "status": "verified_reachable"
+ },
+ {
+  "id": "julius-ai",
+  "at": "2026-11-28T07:37:38.723807+00:00",
+  "source": "https://julius.ai/",
+  "http_status": 200,
+  "final_url": "https://julius.ai/",
+  "method": "automated fetch of official page; title/description copied from it",
+  "status": "verified_reachable"
+ },
+ {
+  "id": "khanmigo",
+  "at": "2026-11-28T07:37:38.723807+00:00",
+  "source": "https://www.khanmigo.ai/",
+  "http_status": 200,
+  "final_url": "https://www.khanmigo.ai/",
+  "method": "automated fetch of official page; title/description copied from it",
+  "status": "verified_reachable"
+ },
+ {
+  "id": "hubspot-ai",
+  "at": "2026-11-28T07:37:38.723807+00:00",
+  "source": "https://www.hubspot.com/artificial-intelligence",
+  "http_status": 200,
+  "final_url": "https://www.hubspot.com/products/artificial-intelligence",
+  "method": "automated fetch of official page; title/description copied from it",
+  "status": "verified_reachable"
+ }
+]

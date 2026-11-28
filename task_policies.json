@@ -1,0 +1,12 @@
+{
+ "priorities": {
+  "P0": "security/availability/indexing failure",
+  "P1": "major technical SEO/conversion",
+  "P2": "high-value keyword/content",
+  "P3": "database expansion, competitor research",
+  "P4": "experiments"
+ },
+ "max_retries": 3,
+ "lock_ttl_seconds": 900,
+ "duplicate_prevention": "sha1(agent|key) dedupe_key unique"
+}

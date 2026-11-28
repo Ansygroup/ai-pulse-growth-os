@@ -1,0 +1,72 @@
+{
+ "AI Writing": [
+  "chatgpt",
+  "claude",
+  "gemini",
+  "notion-ai",
+  "jasper",
+  "grammarly"
+ ],
+ "AI Image Generation": [
+  "midjourney",
+  "leonardo-ai",
+  "stability-ai"
+ ],
+ "AI Video": [
+  "runway",
+  "descript"
+ ],
+ "AI Audio": [
+  "elevenlabs",
+  "suno",
+  "descript"
+ ],
+ "AI Coding": [
+  "claude",
+  "cursor",
+  "github-copilot",
+  "replit"
+ ],
+ "AI Agents": [
+  "zapier",
+  "n8n",
+  "replit"
+ ],
+ "AI Automation": [
+  "zapier",
+  "n8n"
+ ],
+ "AI Research": [
+  "chatgpt",
+  "claude",
+  "gemini",
+  "perplexity",
+  "notebooklm"
+ ],
+ "AI Productivity": [
+  "chatgpt",
+  "notion-ai",
+  "grammarly"
+ ],
+ "AI Marketing": [
+  "canva",
+  "jasper",
+  "hubspot-ai"
+ ],
+ "AI Business": [
+  "hubspot-ai"
+ ],
+ "AI Education": [
+  "notebooklm",
+  "khanmigo"
+ ],
+ "AI Design": [
+  "midjourney",
+  "runway",
+  "canva",
+  "leonardo-ai"
+ ],
+ "AI Data Analysis": [
+  "julius-ai"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "allowed": [
+  "public web research",
+  "read-only site audits",
+  "draft creation",
+  "reports",
+  "local tests",
+  "backups"
+ ],
+ "conditional": [
+  "publishing verified content",
+  "production metadata changes",
+  "structured data changes",
+  "deploys: only via the ai-blog agent that owns the site files"
+ ],
+ "requires_user_approval": [
+  "purchases",
+  "paid ads",
+  "buying backlinks",
+  "billing",
+  "deleting production data",
+  "DNS/domain changes",
+  "sensitive user data",
+  "unsolicited promotion",
+  "exposing credentials"
+ ]
+}

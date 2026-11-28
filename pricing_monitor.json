@@ -1,0 +1,194 @@
+[
+ {
+  "id": "chatgpt",
+  "pricing_url": "https://chatgpt.com/pricing",
+  "pricing_page_http_status": 200,
+  "checked_at": "2026-11-28T07:37:38.723807+00:00",
+  "verified_prices": null,
+  "action": "needs manual/approved extraction"
+ },
+ {
+  "id": "claude",
+  "pricing_url": "https://claude.com/pricing",
+  "pricing_page_http_status": 200,
+  "checked_at": "2026-11-28T07:37:38.723807+00:00",
+  "verified_prices": null,
+  "action": "needs manual/approved extraction"
+ },
+ {
+  "id": "gemini",
+  "pricing_url": null,
+  "pricing_page_http_status": null,
+  "checked_at": "2026-11-28T07:37:38.723807+00:00",
+  "verified_prices": null,
+  "action": "needs manual/approved extraction"
+ },
+ {
+  "id": "perplexity",
+  "pricing_url": "https://www.perplexity.ai/pro",
+  "pricing_page_http_status": 403,
+  "checked_at": "2026-11-28T07:37:38.723807+00:00",
+  "verified_prices": null,
+  "action": "needs manual/approved extraction"
+ },
+ {
+  "id": "midjourney",
+  "pricing_url": null,
+  "pricing_page_http_status": null,
+  "checked_at": "2026-11-28T07:37:38.723807+00:00",
+  "verified_prices": null,
+  "action": "needs manual/approved extraction"
+ },
+ {
+  "id": "cursor",
+  "pricing_url": "https://cursor.com/pricing",
+  "pricing_page_http_status": 200,
+  "checked_at": "2026-11-28T07:37:38.723807+00:00",
+  "verified_prices": null,
+  "action": "needs manual/approved extraction"
+ },
+ {
+  "id": "github-copilot",
+  "pricing_url": "https://github.com/features/copilot/plans",
+  "pricing_page_http_status": 200,
+  "checked_at": "2026-11-28T07:37:38.723807+00:00",
+  "verified_prices": null,
+  "action": "needs manual/approved extraction"
+ },
+ {
+  "id": "elevenlabs",
+  "pricing_url": "https://elevenlabs.io/pricing",
+  "pricing_page_http_status": 200,
+  "checked_at": "2026-11-28T07:37:38.723807+00:00",
+  "verified_prices": null,
+  "action": "needs manual/approved extraction"
+ },
+ {
+  "id": "runway",
+  "pricing_url": "https://runwayml.com/pricing",
+  "pricing_page_http_status": 308,
+  "checked_at": "2026-11-28T07:37:38.723807+00:00",
+  "verified_prices": null,
+  "action": "needs manual/approved extraction"
+ },
+ {
+  "id": "suno",
+  "pricing_url": null,
+  "pricing_page_http_status": null,
+  "checked_at": "2026-11-28T07:37:38.723807+00:00",
+  "verified_prices": null,
+  "action": "needs manual/approved extraction"
+ },
+ {
+  "id": "notion-ai",
+  "pricing_url": "https://www.notion.com/pricing",
+  "pricing_page_http_status": 200,
+  "checked_at": "2026-11-28T07:37:38.723807+00:00",
+  "verified_prices": null,
+  "action": "needs manual/approved extraction"
+ },
+ {
+  "id": "canva",
+  "pricing_url": "https://www.canva.com/pricing/",
+  "pricing_page_http_status": 403,
+  "checked_at": "2026-11-28T07:37:38.723807+00:00",
+  "verified_prices": null,
+  "action": "needs manual/approved extraction"
+ },
+ {
+  "id": "zapier",
+  "pricing_url": "https://zapier.com/pricing",
+  "pricing_page_http_status": 200,
+  "checked_at": "2026-11-28T07:37:38.723807+00:00",
+  "verified_prices": null,
+  "action": "needs manual/approved extraction"
+ },
+ {
+  "id": "n8n",
+  "pricing_url": "https://n8n.io/pricing/",
+  "pricing_page_http_status": 200,
+  "checked_at": "2026-11-28T07:37:38.723807+00:00",
+  "verified_prices": null,
+  "action": "needs manual/approved extraction"
+ },
+ {
+  "id": "jasper",
+  "pricing_url": "https://www.jasper.ai/pricing",
+  "pricing_page_http_status": 200,
+  "checked_at": "2026-11-28T07:37:38.723807+00:00",
+  "verified_prices": null,
+  "action": "needs manual/approved extraction"
+ },
+ {
+  "id": "grammarly",
+  "pricing_url": "https://www.grammarly.com/plans",
+  "pricing_page_http_status": 200,
+  "checked_at": "2026-11-28T07:37:38.723807+00:00",
+  "verified_prices": null,
+  "action": "needs manual/approved extraction"
+ },
+ {
+  "id": "notebooklm",
+  "pricing_url": null,
+  "pricing_page_http_status": null,
+  "checked_at": "2026-11-28T07:37:38.723807+00:00",
+  "verified_prices": null,
+  "action": "needs manual/approved extraction"
+ },
+ {
+  "id": "replit",
+  "pricing_url": "https://replit.com/pricing",
+  "pricing_page_http_status": 200,
+  "checked_at": "2026-11-28T07:37:38.723807+00:00",
+  "verified_prices": null,
+  "action": "needs manual/approved extraction"
+ },
+ {
+  "id": "leonardo-ai",
+  "pricing_url": null,
+  "pricing_page_http_status": null,
+  "checked_at": "2026-11-28T07:37:38.723807+00:00",
+  "verified_prices": null,
+  "action": "needs manual/approved extraction"
+ },
+ {
+  "id": "descript",
+  "pricing_url": "https://www.descript.com/pricing",
+  "pricing_page_http_status": 200,
+  "checked_at": "2026-11-28T07:37:38.723807+00:00",
+  "verified_prices": null,
+  "action": "needs manual/approved extraction"
+ },
+ {
+  "id": "stability-ai",
+  "pricing_url": null,
+  "pricing_page_http_status": null,
+  "checked_at": "2026-11-28T07:37:38.723807+00:00",
+  "verified_prices": null,
+  "action": "needs manual/approved extraction"
+ },
+ {
+  "id": "julius-ai",
+  "pricing_url": "https://julius.ai/pricing",
+  "pricing_page_http_status": 200,
+  "checked_at": "2026-11-28T07:37:38.723807+00:00",
+  "verified_prices": null,
+  "action": "needs manual/approved extraction"
+ },
+ {
+  "id": "khanmigo",
+  "pricing_url": null,
+  "pricing_page_http_status": null,
+  "checked_at": "2026-11-28T07:37:38.723807+00:00",
+  "verified_prices": null,
+  "action": "needs manual/approved extraction"
+ },
+ {
+  "id": "hubspot-ai",
+  "pricing_url": null,
+  "pricing_page_http_status": null,
+  "checked_at": "2026-11-28T07:37:38.723807+00:00",
+  "verified_prices": null,
+  "action": "needs manual/approved extraction"
+ }
+]
