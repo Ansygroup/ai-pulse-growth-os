@@ -30,15 +30,14 @@ def gate(a, domain=""):
     return (not r, r)
 
 def fetch(u, t=25):
-    return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=t).read().decode("utf-8", "replace")
-
-def meta_desc_len(pg):
-    """Length of <meta name=description> content, any attribute order, either quote style."""
-    for tag in re.findall(r"(?is)<meta\b[^>]*>", pg):
-        if re.search(r"""name\s*=\s*['"]description['"]""", tag, re.I):
-            m = re.search(r"""content\s*=\s*(?:'([^']*)'|"([^"]*)")""", tag, re.I)
-            return len((m.group(1) or m.group(2) or "").strip()) if m else 0
-    return 0
+    """GET with polite pacing and backoff on HTTP 429/5xx (Blogger throttles bursts)."""
+    import time, urllib.error
+    for i, wait in enumerate((0, 5, 15, 30)):
+        time.sleep(wait)
+        try:
+            return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=t).read().decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 500, 502, 503) or i == 3: raise
 
 def live_body(pg):
     """Post body from live Blogger HTML; None if the post-body block is not found."""
@@ -57,6 +56,7 @@ def main():
         # live-first: fetch the real page; fall back to the feed body only if the live fetch fails
         body, src, mlen = feed_body, "feed_fallback", None
         try:
+            import time; time.sleep(1.0)
             pg = fetch(link)
             lb = live_body(pg)
             if lb: body, src = lb, "live_html"
