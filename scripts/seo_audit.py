@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Read-only technical SEO audit of a live site. Stdlib only.
 Writes DATABASE/analytics/seo_audit.json and REPORTS/daily/seo_health_<date>.md.
-Usage: seo_audit.py [--site https://aiblogger.us.ci] [--sample 120]
+Usage: seo_audit.py [--site https://aipulsedaily.cc.cd] [--sample 120]
 """
 import argparse, json, random, re, sys, time, urllib.request, urllib.error
 from concurrent.futures import ThreadPoolExecutor
@@ -93,7 +93,7 @@ def audit_page(url):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--site", default="https://aiblogger.us.ci")
+    ap.add_argument("--site", default="https://aipulsedaily.cc.cd")
     ap.add_argument("--sample", type=int, default=120)
     ap.add_argument("--seed", type=int, default=7)
     a = ap.parse_args()
